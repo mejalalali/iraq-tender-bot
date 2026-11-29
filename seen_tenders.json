@@ -1,92 +1,4 @@
 {
-  "edb541a2-2996-4610-b256-fe12f24ab16e": {
-    "version_id": "cc4c77f0-1fe5-4547-81c8-369751d3985d",
-    "deadline": "2026-11-29 10:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "30/2026",
-    "title": "نقل منتسبين محطة كهرباء الرميلة الغازية"
-  },
-  "b9550c29-d955-4470-88f8-70df91bc7e47": {
-    "version_id": "5f65d0f1-705e-4817-b7b1-0ae78bae3eaa",
-    "deadline": "2026-11-29 10:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "31/2026",
-    "title": "تجهيز منظومات قياس الغاز لمحطة كهرباء الرميلة الغازية"
-  },
-  "f8bffc90-dc24-4ca6-826c-77978d161d52": {
-    "version_id": "1e14faba-468d-4d00-bb82-45bdb84a607a",
-    "deadline": "2026-11-29 10:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "38/2026",
-    "title": "نقل وتفريغ الطحين في محافظة كربلاء المقدسة للمرة الاولى"
-  },
-  "53cc18f3-ae30-4a1c-a58b-c4f348d67131": {
-    "version_id": "9db46720-7fbf-470b-9ce6-9549a0a78409",
-    "deadline": "2026-11-29 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "2026/35",
-    "title": "شراء مواد احتياطية للتسجيل"
-  },
-  "bbb62947-5b7d-4527-9972-d400ebe4f19e": {
-    "version_id": "5c5ff52a-eb53-4088-99bd-2942e6a6140f",
-    "deadline": "2026-11-29 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "24/2026",
-    "title": "تجهيز سلك نحاسي مساحة مقطع 1.8ملم2 + 2ملم2 + 2.4ملم2"
-  },
-  "9de55ee4-ced7-4d6a-be61-db473b784640": {
-    "version_id": "489ee850-8003-45b2-9673-49c683d06392",
-    "deadline": "2026-11-29 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "4/2026",
-    "title": "تجهيز منظومة الطاقة الشمسية وتأهيل البوردات"
-  },
-  "8bbaa781-25d3-4a7b-8fbd-a954e0689c06": {
-    "version_id": "52df1287-a21d-47bc-9aac-50a57126c464",
-    "deadline": "2026-11-29 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "5/2026",
-    "title": "انشاء بناية وكالة الوزارة لشؤون الشرطة"
-  },
-  "257651ce-ff81-4632-bf8e-92cc6e4333e0": {
-    "version_id": "10fbfe90-0d06-4149-842c-79163e4b2b30",
-    "deadline": "2026-11-29 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "7/2026",
-    "title": "مناقصة تحميل وتفريغ الحبوب في فرع المثنى"
-  },
-  "7789dba4-a6b2-4adb-9ce1-77056cc2e9c5": {
-    "version_id": "81b0948b-5e61-45f2-8216-1afbd082515d",
-    "deadline": "2026-11-29 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "L1S-148",
-    "title": "مضخات تغذية ماء المرجل المضخة المساعدة والرئيسية مع معدات تخصصية ومواد احتياطية للمرحلتين الاولى والثانية لقسم التورباين لمحطة كهرباء واسط الحرارية"
-  },
-  "d91b34af-2109-44bb-8189-f8d6495df175": {
-    "version_id": "394be6c6-93b0-4439-bb18-34b8f5986d91",
-    "deadline": "2026-11-29 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "MG-2-2026",
-    "title": "تأهيل منظومة الماء الضغوط (الهيدرنت) لمحطة المسيب الغازية"
-  },
-  "b6369817-91e0-41f6-8d0c-8b4f1a1ab5cd": {
-    "version_id": "33773e8b-c46d-4d97-9d8e-ed5769c399c3",
-    "deadline": "2026-11-29 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "SN/28-2026",
-    "title": "تجهيز صمام استنزاف الهواء (BLEED VALVE) وصمام التطهير (PURGE VALVE) لمحطة كهرباء القيارة الغازية"
-  },
   "8d24d735-127f-4ba6-a539-f7e7080e423a": {
     "version_id": "b7d1690c-c7e3-4b8d-86e9-465a2bb1914e",
     "deadline": "2026-11-30 11:00",
@@ -599,6 +511,14 @@
     "number": "1/2026",
     "title": "تنفيذ مصادر الجهد 33 كف محطة ام الربيعين الثانوية جهد 33/11 كف من محطة الرشيدية 132 كف + تجهيز وتنفيذ مصادر جهد 33كف محطة المهندسين الثانوية جهد 33/11 كف + تجهيز وتنفيذ مغذيات 11 كف لمحطة ام الربيعين الثانوية وحسب مواصفة وزارة الكهرباء المعتمدة في تجهيز وتنفيذ المصادر"
   },
+  "1b0d528b-1b7d-46f9-bb14-e495d53bc9bb": {
+    "version_id": "fbdde4fc-0725-4e87-af41-3ae5caab4a1b",
+    "deadline": "2026-12-06 12:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "10/2026",
+    "title": "ترميم واضافة انشاء قاعات لبناية اقسام (النزاهة / كشف المصالح المالية)"
+  },
   "c971f4bd-9c96-4afe-ac0f-7692b6bd612e": {
     "version_id": "eea91d41-c4fb-44de-a698-5bc77243e140",
     "deadline": "2026-12-06 12:00",
@@ -759,6 +679,14 @@
     "number": "610/2026",
     "title": "تجهيز المضختين 706JAمع المحرك"
   },
+  "72fcb003-bd54-4d48-9703-953015a148ec": {
+    "version_id": "ac1c0ed2-8958-4a25-9705-7d2e4d2a2e92",
+    "deadline": "2026-12-07 12:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "9/2026",
+    "title": "تجهيز كيبل ضوئي لشريط الحدودي لقيادة قوات الحدود"
+  },
   "f2a2c3ff-d22c-4857-8346-8a069cadbb22": {
     "version_id": "ab2279a0-03d3-4f85-bf0f-f715cc657002",
     "deadline": "2026-12-07 12:00",
@@ -871,6 +799,14 @@
     "number": "ت2026/11",
     "title": "التأمين على موظفي وممتلكات شركة المشاريع النفطية التابعة لوزارة النفط لعام 2027"
   },
+  "e6cdc386-3de1-4a58-9524-d6fe620c7b55": {
+    "version_id": "d3c8b6d9-e907-40fc-b043-39f8e5ed95c3",
+    "deadline": "2026-12-09 13:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "2",
+    "title": "تجهيز منظومة طاقة شمسية"
+  },
   "16851928-11fe-4b30-8230-4b8d8d5afa8f": {
     "version_id": "1eea3b54-fb86-49fb-9af8-2ab29b39dc4c",
     "deadline": "2026-12-09 13:00",
@@ -951,6 +887,14 @@
     "number": "(7) لسنة 2026/استثمارية /2024",
     "title": "بناء مدرسة ابتدائية 12 صف تصميم محمد الدرة في قرية خراب التبن في محافظة نينوى"
   },
+  "5785205d-892a-41d5-9874-fc83c4a863d7": {
+    "version_id": "6c0ac661-feb1-4ad6-8404-983297bf5daf",
+    "deadline": "2026-12-13 12:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "E2G-083",
+    "title": "تجهيز مواد وعمل لاطالة عمر الوحدات التوليدية (LTE-Life Time Extension GT11-GT12) لمحطة كهرباء الصدر الغازية Supply materials and work for extending the service life of generating units(LTE-Life Time Extension GT11-GT12)"
+  },
   "78b6a6c2-1515-40e8-9ff7-7e1bcdc7c09f": {
     "version_id": "1b0bde17-4ee7-44d6-8f3c-c8ecee5ccbae",
     "deadline": "2026-12-13 12:00",
@@ -959,6 +903,30 @@
     "number": "HG-3-2026",
     "title": "ربط خزانات LDO لوحدات GE مع خزانات LDO للوحدة الخامسة"
   },
+  "8e27c8af-9dd4-4b08-9a3b-1da16235fb29": {
+    "version_id": "d399f13a-af0f-434f-a79e-2f5ffbb96b56",
+    "deadline": "2026-12-13 12:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "ت3ب/2026",
+    "title": "تجهيز محولات توزيع جهد 0.4/11 كف سعة 250 كفا بكمية 65 محولة"
+  },
+  "94354bdd-47b6-40ab-ad44-9fb1d3c48f64": {
+    "version_id": "6e44d669-1a8d-46bf-9e88-96f6ba79120a",
+    "deadline": "2026-12-13 12:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "ت3د /2026",
+    "title": "تجهيز محولات توزيع جهد 0.4/11 كف سعة 250 كفا بكمية (65) محولة"
+  },
+  "6473f8ab-1d84-447a-98d3-784242ae5a88": {
+    "version_id": "6029adc2-a284-46f7-991b-4e2e0d0f0559",
+    "deadline": "2026-12-13 12:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "ت3ك /2026",
+    "title": "تجهيز محولات توزيع جهد 0.4/11كف سعة 250 كفا بكمية 60 محولة"
+  },
   "7475d9b6-ca65-40b1-b672-ef83400fb3b4": {
     "version_id": "813570f7-66dc-439c-abc9-012b3014f22f",
     "deadline": "2026-12-13 14:00",
@@ -966,6 +934,22 @@
     "extension_count": 0,
     "number": "2/2026",
     "title": "تجهيز وتشغيل منظومة مجهز قدرة (UPS) للمصاعد في مستشفى الشهيد غازي الحريري للجراحات التخصصية"
+  },
+  "0faf8bc2-4883-4499-b97b-07d8c0f8ff6a": {
+    "version_id": "b486cadc-c095-46be-a7ed-4019e93f7c6c",
+    "deadline": "2026-12-13 14:30",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "2026/8",
+    "title": "مناقصة عامة لتجهيز الأدوية"
+  },
+  "d529b465-00d9-46e6-a4a0-26e6980653d8": {
+    "version_id": "3c9e2c08-9f24-4522-8da8-6c27e3fbe79f",
+    "deadline": "2026-12-13 14:30",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "MED -15-2026-A",
+    "title": "مناقصة عامة لتجهيز الأدوية"
   },
   "1ec6c8e0-a933-43c7-a982-fd358934c3dc": {
     "version_id": "a1a49883-61d8-466f-bbe5-37dcde296aac",
@@ -1006,6 +990,14 @@
     "extension_count": 0,
     "number": "48L/2026",
     "title": "أنشاء حوض ماء اطفاء سعة(300)م /موقع تصنيع أسطوانات الكوت"
+  },
+  "a565b0fd-a7f5-4beb-9e7d-806d6473015e": {
+    "version_id": "fe215943-6960-44f1-b9e8-45f4b2c3db77",
+    "deadline": "2026-12-14 13:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "4L/2026",
+    "title": "نقل منتسبي فرع غاز كركوك"
   },
   "fc54dbe0-9dc8-4996-bc60-e800307fa790": {
     "version_id": "3c8627bd-2a70-40d8-8af2-bce38bff8792",
@@ -1295,6 +1287,14 @@
     "number": "13260410",
     "title": "تجهيز مادة مذيب الفرفرال"
   },
+  "8082ef91-c451-4270-b6d0-96072c1fa4dc": {
+    "version_id": "bc58311c-3576-4f73-9662-7332a75378ab",
+    "deadline": "2026-12-23 13:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "50L/2026",
+    "title": "نقل منتسبي فرع غاز نينوى"
+  },
   "0717704a-e351-434f-9306-26bf46a13d3e": {
     "version_id": "7dd21b9c-16d3-4904-bb79-857fe6a1ec68",
     "deadline": "2026-12-23 14:30",
@@ -1382,22 +1382,6 @@
     "extension_count": 0,
     "number": "27-2026",
     "title": "تجهيز مضخات النفط الاسود وبعدد اثنين مع المواد الاحتياطية الخاصة بها."
-  },
-  "4306caee-ded8-405a-a668-c002d6469ae6": {
-    "version_id": "a295191f-b53a-44f0-b107-f54aeb7eeb73",
-    "deadline": "2026-11-29 12:00",
-    "status": "Published",
-    "extension_count": 1,
-    "number": "1",
-    "title": "تجهيز وتركيب ونصب زتشغيل شبكة انترانت لبناية المركز الوطني للاستشارات الهندسية لأغراض العمل على برنامج الرفت الشبكي ـ المرحلة الأولى"
-  },
-  "65304ece-b2d2-43fb-94bc-088c5dad1d3c": {
-    "version_id": "923eb267-daf2-453e-9840-1ea0e21d3b42",
-    "deadline": "2026-11-29 14:30",
-    "status": "Published",
-    "extension_count": 2,
-    "number": "MED -7-2026-AD",
-    "title": "مناقصة عامة لتجهيز الأدوية"
   },
   "2270da5c-07ee-4fc0-acca-523fa245d492": {
     "version_id": "01034786-388d-40a9-86c4-12b4067442c3",
