@@ -1,132 +1,4 @@
 {
-  "8d24d735-127f-4ba6-a539-f7e7080e423a": {
-    "version_id": "b7d1690c-c7e3-4b8d-86e9-465a2bb1914e",
-    "deadline": "2026-11-30 11:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "1/2026",
-    "title": "تجهيز اجهزة مختبرية"
-  },
-  "b8883a98-66df-4b88-b9db-89c0a7e7c108": {
-    "version_id": "4a33a9a5-4f9e-4e39-a0f8-5fb44cf567a5",
-    "deadline": "2026-11-30 11:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "ش ن و - ت- 26087",
-    "title": "مشروع انشاء نادي بدرة التخصصي لرفع الاثقال ضمن مشاريع الرقعة الجغرافية الثامنة ضمن حصة محافظة واسط"
-  },
-  "86fbec56-197c-406f-80e4-96279d98a42c": {
-    "version_id": "c99bb2ed-0c1b-4e02-af99-a9589ef6a9fd",
-    "deadline": "2026-11-30 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "12/SDI/م/2026",
-    "title": "مناقصة azithromycin 500kg"
-  },
-  "853e3780-51a6-48fe-8585-0500025680bd": {
-    "version_id": "09910ac0-c60b-45de-9ddc-38806f8e6124",
-    "deadline": "2026-11-30 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "2026/10",
-    "title": "تجهيز منظومات تعقيم واجهزة تعقيم لمشاريع الماء والابار العاملة في المحافظة"
-  },
-  "e0885cb0-ab7d-4e27-a27b-1f98bf1527b7": {
-    "version_id": "64850a3e-40c7-4f57-8d42-70f67e2b7246",
-    "deadline": "2026-11-30 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "2026/7",
-    "title": "نصب منظومة طاقة شمسية بقدرة قصوى (KW250) مديرية كمرك المنطقة الشمالية مع تجهيز (A300) ليلا لمدة ثلاثة ساعات"
-  },
-  "570c2251-78aa-4627-a180-2c4f5f49d95d": {
-    "version_id": "57f10954-baab-4fca-8ee7-56f9094fe10c",
-    "deadline": "2026-11-30 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "3/م/2026",
-    "title": "مناقصة نقل منتسبي مقر الشركة العامة من مناطق سكناهم الى مقر الشركة وبالعكس"
-  },
-  "29d3f443-3c02-4633-9708-1bc8c815d0a7": {
-    "version_id": "12a17146-c3e2-4a65-a59b-44a599622368",
-    "deadline": "2026-11-30 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "4/T/SCOSI/2026",
-    "title": "ازالة و تنصيب انابيب جدار الفرن لمنطقة الاحتراق لمراجل الوحدة التوليدية الثالثة"
-  },
-  "34a2611d-45ca-4fc8-8bf7-a91c44c4b05a": {
-    "version_id": "fa05a6f7-ffcc-478d-912d-a1ca23edc16d",
-    "deadline": "2026-11-30 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "5/T/SCOSI/2026",
-    "title": "انشاء و نصب خزان 2000 متر مكعب مع منظومة الفلترة و مضخات سحب و دفع"
-  },
-  "ec49001f-84e9-4748-a59f-06f50bc03e28": {
-    "version_id": "fc81823c-4cb9-446b-a100-8434db95b4f7",
-    "deadline": "2026-11-30 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "6/2026",
-    "title": "انشاء مراكز شرطة عدد (5) في بغداد والمحافظات"
-  },
-  "1c3b100c-a4e4-4cf1-806d-008e05121110": {
-    "version_id": "95238b77-751f-4b75-8cce-d8fdb5ef6e5e",
-    "deadline": "2026-11-30 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "6/2026",
-    "title": "مناقصة تحميل وتفريغ الحبوب في سايلو النجف الافقي"
-  },
-  "ec33fa25-39b5-49ca-81a6-f7a964c9b678": {
-    "version_id": "37b63298-42ca-4960-bedf-8e79a1c507e4",
-    "deadline": "2026-11-30 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "L1S-155",
-    "title": "تجهيز محركات كهربائية ذات جهد عالي للوحدات التوليدية للمرحلتين الاولى والثانية وحسب المواصفات المعدة في اصل المناقصة لمحطة كهرباء واسط الحرارية"
-  },
-  "26ac0b5e-78ac-42dd-96e1-4f1a1ef4815c": {
-    "version_id": "ba99a5cf-4704-4426-86ea-8d696ae8c897",
-    "deadline": "2026-11-30 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "د.ص2026/1",
-    "title": "تجهيز محولات توزيع جهد 11/0.4 ك.ف سعة 400 ك.ف"
-  },
-  "0cf35ec8-af7a-422a-ac4f-3d51f29bf444": {
-    "version_id": "206a3858-60fe-458a-bc73-751bd718d11d",
-    "deadline": "2026-11-30 14:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "1",
-    "title": "مشروع تصنيع وتجميع وصيانة عجلات مكافحة الحرائق والاسعافات والعيادات المتنقلة بانواعها"
-  },
-  "b1c4871e-a808-425a-86cc-55125e184a62": {
-    "version_id": "f8629ff7-5318-4e8e-bf20-ef0878f6489e",
-    "deadline": "2026-11-30 14:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "2",
-    "title": "مشروع تصنيع وتجميع وصيانة الخزانات العمودية والافقية والخزانات المقطعية لمختلف الاستخدامات"
-  },
-  "c2896948-54cf-4eb8-8250-d2158dbcff01": {
-    "version_id": "5867fbb2-247f-411f-8931-789ebbe688dd",
-    "deadline": "2026-11-30 14:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "2-2025",
-    "title": "مشروع تجميع وتصنيع وصيانة مضخات الماء والنفط-"
-  },
-  "d5cd0fd8-00c8-4a11-afa7-581bcbfac35d": {
-    "version_id": "5a56d82a-e035-4c60-82b9-b55da3ff5e2b",
-    "deadline": "2026-11-30 14:30",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "MED -7-2026-E",
-    "title": "مناقصة عامة لتجهيز الأدوية"
-  },
   "884f4a9c-57b3-474d-8590-106b276e0e99": {
     "version_id": "dd2464ae-309b-4c5b-a590-6024e5163623",
     "deadline": "2026-12-01 10:00",
@@ -367,14 +239,6 @@
     "number": "47L/2026",
     "title": "انشاء محطة الغاز السائل للسيارات في النجف الاشرف في موقع عمود 110"
   },
-  "eec62f59-6d9e-4aeb-bac3-69ea8539e6e9": {
-    "version_id": "3ee5219f-99cb-49c8-9bb4-2b0d84bc7f13",
-    "deadline": "2026-12-02 14:30",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "A/2026/2",
-    "title": "مناقصة عامة لتجهيز الأدوية"
-  },
   "8f570499-ace1-4aca-aebc-b796a94524b3": {
     "version_id": "566cec98-5111-453e-a505-e66e48ffc924",
     "deadline": "2026-12-03 10:00",
@@ -422,14 +286,6 @@
     "extension_count": 0,
     "number": "اعلان رقم 2 مديرية بلدية النجف",
     "title": "تأهيل متنزه حي المعلمين (العائلة) وبمساحة كلية (22,700)م2"
-  },
-  "e3dc968d-083b-4810-a3a4-280ea471456e": {
-    "version_id": "7013ab05-d890-4c1d-a529-28e443b5f632",
-    "deadline": "2026-12-03 14:30",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "SUP 91 GSU/2026/58R1",
-    "title": "مستلزمات جراحة عامة / معمرة أساسي"
   },
   "dea77a0d-b54b-4d3a-bccb-76b9dc754a73": {
     "version_id": "50f24507-b6db-494a-954a-125989a99631",
@@ -607,6 +463,14 @@
     "number": "SN/7-2026",
     "title": "تجهيز زيت تورباين نوع Total T-32 وبكمية 300 برميل لمحطة كهرباء الموصل الغازية"
   },
+  "1f2c27a6-b589-46c0-b33d-67f7b3047807": {
+    "version_id": "d3e46b2d-6fad-40c3-8f69-8107d444513c",
+    "deadline": "2026-12-06 12:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "ش.ب/2026/26",
+    "title": "تجهيز أدوات أحتياطية للمحطات الثانوية نوع LSE ,SIEMENS"
+  },
   "b2cb0f74-6feb-4699-a016-6b47e72c3922": {
     "version_id": "84f5c30b-3a90-4b78-871e-1ad324678e64",
     "deadline": "2026-12-06 13:00",
@@ -638,14 +502,6 @@
     "extension_count": 0,
     "number": "1/2026",
     "title": "تأمين عمال تنظيف لبناية الادارة العامة والمواقع التابعة لها في دائرة مدينة الطب"
-  },
-  "c0f4e4f6-2e6f-4c7b-8708-b58c68dc70e2": {
-    "version_id": "79cbdb1b-0f9c-40da-ada3-d09b398f6809",
-    "deadline": "2026-12-06 14:30",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "2026/7",
-    "title": "مناقصة عامة لتجهيز الأدوية"
   },
   "0b858947-2218-454f-9615-3ce18a5fcb26": {
     "version_id": "a3416a6e-473f-44ba-9c5c-803c8b468ba7",
@@ -783,6 +639,38 @@
     "number": "(11) لسنة 2026/استثمارية /2024",
     "title": "تبليط شوارع في قصبتي باطنايا وتللسقف بطول 4189 م في محافظة نينوى"
   },
+  "6fc42470-0d07-4d0b-b438-62e395e11bda": {
+    "version_id": "4502ef39-b1d3-4e89-83e2-1edbee384736",
+    "deadline": "2026-12-09 12:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "(2) لسنة 2026",
+    "title": "مشروع احتياجات الامنية للاقسام السجنية كافة والمستلزمات التقنية والكهربائية وتجهيزات المنتسبين"
+  },
+  "d8467d9c-e9f8-458a-9e74-229fc56b2df1": {
+    "version_id": "e0d3697d-de1f-4d0f-888c-210bfefc34a2",
+    "deadline": "2026-12-09 12:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "(4) لسنة 2026",
+    "title": "مشروع احتياجات الاقسام الداخلية والخارجية وشعب الصيانة والاليات والمخازن في دائرة الاصلاح العراقية"
+  },
+  "fa6e9e47-5872-4200-9736-999c275629b3": {
+    "version_id": "1cf5f58b-a382-472f-b9ce-b97ffd41157a",
+    "deadline": "2026-12-09 12:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "11/2026",
+    "title": "تجهيز سياج من الكونكريت المسلح مسبق الصب بريكاست لمقر الوزارة"
+  },
+  "b92912aa-2d85-4fe9-9d66-e041a48e343a": {
+    "version_id": "b8f45e18-6b84-492f-b64a-1baa8320cd92",
+    "deadline": "2026-12-09 12:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "28/2026",
+    "title": "نقل منتسبي مقر الشركة العامة لتوزيع كهرباء الشمال"
+  },
   "3b49fb48-a3a8-4885-a809-059d04b3d791": {
     "version_id": "e10fc604-ffc5-4781-9585-9157de2045aa",
     "deadline": "2026-12-09 12:00",
@@ -854,6 +742,14 @@
     "extension_count": 0,
     "number": "N-3-2026",
     "title": "تصليح ريش التورباين للصف الثاني والثالث المتحرك المبرد + 13DC"
+  },
+  "a6e4b3cd-189e-4d51-839f-53da216013ff": {
+    "version_id": "1fc58b1b-9fb5-4036-a6d6-5f0d49c324e5",
+    "deadline": "2026-12-10 13:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "7/م/ب ن م/2026",
+    "title": "تنفيذ الاعمال المدنية الخاصة بمشروع انشاء ساحة لخزن الزيوت والشحوم في الرميلة الشمالية"
   },
   "f7d0957c-8367-4b0e-965c-f26cdef4f8e4": {
     "version_id": "98fda59d-e1b8-48a0-ab21-05da52082415",
@@ -1343,6 +1239,22 @@
     "number": "ش ن و - خ - 26082",
     "title": "تجهيز مادة كاسر استحلاب"
   },
+  "740700e2-c2ef-4506-b2c7-eae4ac8f127f": {
+    "version_id": "ec38c458-8458-4067-add8-ddc8bfeb06e2",
+    "deadline": "2026-12-27 12:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "(16) لسنة 2026/استثمارية /2024",
+    "title": "(بناء مدرسة ابتدائية 6 صف في قرية السيباية الشرقية) قضاء البعاج ناحية القحطانية في محافظة نينوى"
+  },
+  "7b2effa2-eae6-4c47-83e1-a3c3af43e343": {
+    "version_id": "c205dc26-8973-4da6-a7d6-677e34e20645",
+    "deadline": "2026-12-27 12:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "(17) لسنة 2026/استثمارية /2024",
+    "title": "(تجهيز وتنفيذ محولة قدرة لمحطة القحطانية الثانوية (11/33) كف)قضاء البعاج ناحية القحطانية في محافظ نينوى"
+  },
   "0664e980-3877-4744-9767-1919db238d0e": {
     "version_id": "d8342ae6-4bf3-4692-b817-ef20b2497ab1",
     "deadline": "2026-12-27 12:00",
@@ -1382,30 +1294,6 @@
     "extension_count": 0,
     "number": "27-2026",
     "title": "تجهيز مضخات النفط الاسود وبعدد اثنين مع المواد الاحتياطية الخاصة بها."
-  },
-  "2270da5c-07ee-4fc0-acca-523fa245d492": {
-    "version_id": "01034786-388d-40a9-86c4-12b4067442c3",
-    "deadline": "2026-11-30 14:30",
-    "status": "Published",
-    "extension_count": 1,
-    "number": "LAB 34-2026-8A",
-    "title": "مواد امراض الدم"
-  },
-  "478464ae-a7c4-4bea-9fc2-dd6c722cb4ae": {
-    "version_id": "ee9272ad-6b68-48ca-acc4-c7d009445db9",
-    "deadline": "2026-11-30 14:30",
-    "status": "Published",
-    "extension_count": 2,
-    "number": "MED -11-2026-B",
-    "title": "مناقصة عامة لتجهيز الأدوية"
-  },
-  "287764ce-d292-47ce-9f04-c8d802fe05c8": {
-    "version_id": "aa6e41e9-111a-43bb-b467-5f0fcef4142b",
-    "deadline": "2026-12-01 14:30",
-    "status": "Published",
-    "extension_count": 1,
-    "number": "MED -11-2026-Ab",
-    "title": "مناقصة عامة لتجهيز الأدوية"
   },
   "ef85f1be-ffea-418e-bb3b-e99e15221c73": {
     "version_id": "be53cb55-8dc9-487b-8e19-756fe0fd38ad",
@@ -1455,6 +1343,14 @@
     "number": "2002/26/75",
     "title": "تجهيز اجهزة معالجة ونمذجة اللباب الصخري (اعلان اول )"
   },
+  "d5cd0fd8-00c8-4a11-afa7-581bcbfac35d": {
+    "version_id": "ba71c6b4-5f52-46e0-8627-9af7298a0c09",
+    "deadline": "2026-12-07 14:30",
+    "status": "Published",
+    "extension_count": 1,
+    "number": "MED -7-2026-E",
+    "title": "مناقصة عامة لتجهيز الأدوية"
+  },
   "5073bee3-7e97-4e52-b086-3b5ac60ea880": {
     "version_id": "25c687f5-942a-4972-82e6-f948761940f3",
     "deadline": "2026-12-08 12:00",
@@ -1471,6 +1367,14 @@
     "number": "66/2026/36",
     "title": "تجهيز أجهزة الرنين المغناطيسي"
   },
+  "287764ce-d292-47ce-9f04-c8d802fe05c8": {
+    "version_id": "18eaa08e-f384-4306-8a33-8be49ccd2187",
+    "deadline": "2026-12-08 14:30",
+    "status": "Published",
+    "extension_count": 2,
+    "number": "MED -11-2026-Ab",
+    "title": "مناقصة عامة لتجهيز الأدوية"
+  },
   "d6d785d5-a37b-4588-b3ea-5438757c0c4e": {
     "version_id": "b212dd85-d711-4b00-a3e0-6cb5e7c99acc",
     "deadline": "2026-12-08 14:30",
@@ -1478,6 +1382,14 @@
     "extension_count": 1,
     "number": "SUP 83/2026/83",
     "title": "مستلزمات جراحة بولية / معمرة أساسي"
+  },
+  "eec62f59-6d9e-4aeb-bac3-69ea8539e6e9": {
+    "version_id": "62f8bfe4-b7fc-4148-bebb-7ebe8055006b",
+    "deadline": "2026-12-09 14:30",
+    "status": "Published",
+    "extension_count": 1,
+    "number": "A/2026/2",
+    "title": "مناقصة عامة لتجهيز الأدوية"
   },
   "6a43b7b8-72e7-40c6-976b-9f50aa0dac1c": {
     "version_id": "f2f14a4a-21a3-4491-8801-e5e107527cf7",
@@ -1534,6 +1446,22 @@
     "extension_count": 1,
     "number": "SUP 87/2026/90",
     "title": "مستلزمات جراحة القلب / نبيذة أساسي"
+  },
+  "e3dc968d-083b-4810-a3a4-280ea471456e": {
+    "version_id": "080684a0-5e5c-4ff8-943a-90c46f761211",
+    "deadline": "2026-12-17 14:30",
+    "status": "Published",
+    "extension_count": 1,
+    "number": "SUP 91 GSU/2026/58R1",
+    "title": "مستلزمات جراحة عامة / معمرة أساسي"
+  },
+  "c0f4e4f6-2e6f-4c7b-8708-b58c68dc70e2": {
+    "version_id": "2646a4c6-2cfc-4130-925a-e0ca8852f87b",
+    "deadline": "2026-12-20 14:30",
+    "status": "Published",
+    "extension_count": 1,
+    "number": "2026/7",
+    "title": "مناقصة عامة لتجهيز الأدوية"
   },
   "90cbf76b-99f3-4474-9162-2ee62a32ba66": {
     "version_id": "e982ad48-f37d-4704-9d5e-9589a157cf53",
