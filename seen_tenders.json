@@ -1,20 +1,4 @@
 {
-  "dea77a0d-b54b-4d3a-bccb-76b9dc754a73": {
-    "version_id": "50f24507-b6db-494a-954a-125989a99631",
-    "deadline": "2026-12-03 14:30",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "SUP 95/2026/89",
-    "title": "مستلزمات عيون / نبيذة أساسي وهجينة أساسي ومعمرة أساسي"
-  },
-  "98e84d25-1670-4643-a345-c9d708b98db0": {
-    "version_id": "fd99adf7-b766-4aa4-ab87-a49829a19ea3",
-    "deadline": "2026-12-04 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "4172",
-    "title": "فرصة استثمارية لانشاءمؤسسة تعليمية"
-  },
   "6b07f1cc-e634-472e-b2b9-e5eaf4297823": {
     "version_id": "03130246-54f8-4136-b408-a9b6cde6a731",
     "deadline": "2026-12-06 10:00",
@@ -655,6 +639,22 @@
     "number": "SUP 95/2026/96",
     "title": "مستلزمات عيون"
   },
+  "a91f2549-15db-4ba1-82bf-2a32ffba335a": {
+    "version_id": "421af999-832b-46c6-a207-ad906316172c",
+    "deadline": "2026-12-15 10:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "26/2026",
+    "title": "تجهيز مواد احتياطية لمنظومة معالجة المياه لمحطة كهرباء الرميلة الغازية"
+  },
+  "b9550c29-d955-4470-88f8-70df91bc7e47": {
+    "version_id": "4c94eb09-6082-4c72-b9b8-2510423d6e53",
+    "deadline": "2026-12-15 10:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "31/2026",
+    "title": "تجهيز منظومات قياس الغاز لمحطة كهرباء الرميلة الغازية"
+  },
   "10cad0bb-395b-445e-83f3-6a09ed4ce6d8": {
     "version_id": "8774b95d-dc6f-4863-b05f-41764ae81cee",
     "deadline": "2026-12-15 12:00",
@@ -1054,6 +1054,14 @@
     "extension_count": 0,
     "number": "7 / 2026",
     "title": "انشاء محطة تعبئة وقود صدر اليوسفية الحكومية"
+  },
+  "f025da85-d6da-4ec0-b52c-4aac4451c67d": {
+    "version_id": "a02268cf-01f5-49f2-b0f3-fabbb51f8f8f",
+    "deadline": "2026-12-22 14:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "رقم ( 33 لسنة 2026 ) اشغال",
+    "title": "تأهيل الطريق الرابط بين مدخل النساف والسدة بطول 900 متر وعرض 12 متر"
   },
   "cddc9550-54cf-4532-a733-1bfc7c5fbd3c": {
     "version_id": "21434d5c-1dab-4312-8220-b8a7746c433c",
