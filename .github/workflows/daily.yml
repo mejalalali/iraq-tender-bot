@@ -34,12 +34,12 @@ jobs:
           pip install -r requirements.txt
       - name: Diagnose main.py
         run: |
-          echo "CURRENT BRANCH:"
+       echo "CURRENT BRANCH:"
           git branch --show-current
           echo "CURRENT COMMIT:"
           git rev-parse HEAD
-          echo "FIRST 10 LINES OF MAIN.PY:"
-          head -n 10 main.py
+          echo "LINES 85 TO 110:"
+          nl -ba main.py | sed -n '85,110p'
           echo "PYTHON SYNTAX CHECK:"
           python -m py_compile main.py
 
