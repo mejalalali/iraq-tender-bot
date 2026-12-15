@@ -1,76 +1,4 @@
 {
-  "1ec6c8e0-a933-43c7-a982-fd358934c3dc": {
-    "version_id": "a1a49883-61d8-466f-bbe5-37dcde296aac",
-    "deadline": "2026-12-14 10:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "37/2026",
-    "title": "تجهيز و نصب منظومة تصفية الغاز لمحطة كهرباء الرميلة الغازية"
-  },
-  "7d4cec60-a5dd-4b58-acb6-d732a681e898": {
-    "version_id": "3cba5a72-9d96-4e2a-a775-89ee390dc95d",
-    "deadline": "2026-12-14 11:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "ش ن و/ت /26048",
-    "title": "مشروع انشاء بناية الاستعلامات"
-  },
-  "570c2251-78aa-4627-a180-2c4f5f49d95d": {
-    "version_id": "481054cb-d297-4791-a8ef-f2850e075b4f",
-    "deadline": "2026-12-14 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "3/م/2026",
-    "title": "مناقصة نقل منتسبي مقر الشركة العامة من مناطق سكناهم الى مقر الشركة وبالعكس"
-  },
-  "9e77650a-81ec-4a67-8cbd-2f1f84b070a3": {
-    "version_id": "aadc39ad-58f1-44d1-a8e7-34d663726d13",
-    "deadline": "2026-12-14 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "9011/26/05",
-    "title": "تجهيز مكائن اللحام بمحرك ديزل عدد 10 (اعلان اول)"
-  },
-  "2f8b9861-dcbe-4a19-bc4a-b6d2616d0fee": {
-    "version_id": "487464d2-c6d9-4591-98c6-0bb16b33e7d7",
-    "deadline": "2026-12-14 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "L1S-168",
-    "title": "تجهيز مضخات الضغط التخلخلي لوحدات المرحلة الاولى والثانية لقسم التورباين لمحطة كهرباء واسط"
-  },
-  "321abe3f-8ef4-4b12-9eff-01859807d026": {
-    "version_id": "3c3c3ce6-2499-4e85-825a-88adc748ab43",
-    "deadline": "2026-12-14 13:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "48L/2026",
-    "title": "أنشاء حوض ماء اطفاء سعة(300)م /موقع تصنيع أسطوانات الكوت"
-  },
-  "a565b0fd-a7f5-4beb-9e7d-806d6473015e": {
-    "version_id": "fe215943-6960-44f1-b9e8-45f4b2c3db77",
-    "deadline": "2026-12-14 13:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "4L/2026",
-    "title": "نقل منتسبي فرع غاز كركوك"
-  },
-  "fc54dbe0-9dc8-4996-bc60-e800307fa790": {
-    "version_id": "3c8627bd-2a70-40d8-8af2-bce38bff8792",
-    "deadline": "2026-12-14 13:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "6 - 2026",
-    "title": "أعادة تأهيل منظومة الحماية الكاثودية داخل الشركة"
-  },
-  "45d2965f-b979-432b-b57d-0bde7a2b3240": {
-    "version_id": "49cde59d-62bf-4f42-a2fc-6e697f33e80c",
-    "deadline": "2026-12-14 14:30",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "SUP 91 GSU/2026/70R",
-    "title": "مستلزمات جراحة عامة / نبيذة أساسي"
-  },
   "a91f2549-15db-4ba1-82bf-2a32ffba335a": {
     "version_id": "421af999-832b-46c6-a207-ad906316172c",
     "deadline": "2026-12-15 10:00",
@@ -158,14 +86,6 @@
     "extension_count": 0,
     "number": "02-26-2389-D",
     "title": "PNEWMATIC STOPPERS تجهيز سدادات هوائية"
-  },
-  "b804c151-66a3-4c2d-8e55-1a1f6da7ea11": {
-    "version_id": "9e2a549d-cafc-46e8-94a1-c762165571e1",
-    "deadline": "2026-12-15 13:00",
-    "status": "Published",
-    "extension_count": 1,
-    "number": "11-26-2397-D",
-    "title": "TWO INTEGRATED MOBILE LABORATORICS FOR THE EXPORTED CRUDE OIL SPECIFICATIONS FROM BASRA AND KHOR AL AMAYA OIL TERMINALS تجهيز مختبرين متكاملين متنقلين لتحليل مواصفات النفط الخام المصدر من مينائي البصرة وخور العمية النفطيين"
   },
   "e4124857-d76f-4419-8db6-bd45d79d90ef": {
     "version_id": "39899e7d-059f-4ee7-8c0b-888c16161970",
@@ -375,14 +295,6 @@
     "number": "PRJ-26-2388-D",
     "title": "ENGINEERING, PROCUREMENT & ANCILLARY WORKS INCLUDING CONSTRUCTION , INSALLATION , COMMISSIONING AND WARRANTYOF PIPELINE SURGE RELIEF VALVE SKID SYSTEMS منظومة امان لحماية محطات الضخ الرئيسية والانابيب التصديرية في المستودعات النفطية"
   },
-  "134ac991-a866-49f0-ad1f-d44564fab1af": {
-    "version_id": "6814efdf-bf33-4555-a950-63411a2480e2",
-    "deadline": "2026-12-17 14:30",
-    "status": "Published",
-    "extension_count": 1,
-    "number": "SUP 87/2026/90",
-    "title": "مستلزمات جراحة القلب / نبيذة أساسي"
-  },
   "e3dc968d-083b-4810-a3a4-280ea471456e": {
     "version_id": "080684a0-5e5c-4ff8-943a-90c46f761211",
     "deadline": "2026-12-17 14:30",
@@ -398,6 +310,14 @@
     "extension_count": 0,
     "number": "4052",
     "title": "مجمع تجاري في قضاء الصويرة"
+  },
+  "cb5cc0b7-c4a8-42e0-af81-8e9ad6f34abf": {
+    "version_id": "580c4212-376a-4cc1-a76b-6689f7134aa5",
+    "deadline": "2026-12-20 10:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "2026/9",
+    "title": "نقل وتفريغ الطحين في محافظة البصرة للمرة الثالثة"
   },
   "0497e40b-e9df-496b-8dca-ef4958cbeda8": {
     "version_id": "1f722118-82b0-474c-ab2f-0b8a3122d4fd",
@@ -544,7 +464,7 @@
     "title": "تجهيز عمود حديد مغلون مدور ض.ع 11م مع الملحقات عدد/1040"
   },
   "a2db0676-1bb1-45b7-8d08-9755abc3c620": {
-    "version_id": "61dc84db-c7c3-4ba0-8608-26ce41305bf8",
+    "version_id": "e09bb72a-653c-4db6-bdb0-552242ac26cd",
     "deadline": "2026-12-20 12:00",
     "status": "Published",
     "extension_count": 0,
@@ -552,7 +472,7 @@
     "title": "تجهيز قابلو 1×400 ملم جهد33 ك.ف بكمية 6800م"
   },
   "8f9ddc69-8992-4d4b-8dce-5bdca0a37572": {
-    "version_id": "d0a15a6e-4f84-4001-b7ad-bfe3ba8e2543",
+    "version_id": "d60a1315-c19d-416d-a386-32183e462ab7",
     "deadline": "2026-12-20 12:00",
     "status": "Published",
     "extension_count": 0,
@@ -560,7 +480,7 @@
     "title": "تجهيز قابلو (3×150) ملم جهد 11كي في بكمية 5500م"
   },
   "847204dc-ce5a-467b-9ed9-057afe4aa228": {
-    "version_id": "0f5b8215-8ea7-4201-9802-78ec20973bc5",
+    "version_id": "d8bb37bf-1afa-4f2c-a2ab-381c38b87482",
     "deadline": "2026-12-20 12:00",
     "status": "Published",
     "extension_count": 0,
@@ -568,7 +488,7 @@
     "title": "تجهيز قابلو (3×150) ملم جهد 11 ك. ف بكمية 5750"
   },
   "8b073d50-e24f-44d6-a781-61a4a451168c": {
-    "version_id": "d3ae743c-04a4-4678-8d3d-aa95a4385d4d",
+    "version_id": "8339b56d-ed95-4ca4-8506-f12fe2bccc8a",
     "deadline": "2026-12-20 12:00",
     "status": "Published",
     "extension_count": 0,
@@ -576,12 +496,20 @@
     "title": "تجهيز قابلو 1×400ملم جهد 33ك.ف بكمية 6500م"
   },
   "69ec9a31-418b-4dab-88a9-4801b8946c67": {
-    "version_id": "1286446c-01bd-4af9-93ca-539e370adfc0",
+    "version_id": "bcc05fa8-1c55-43d1-b06f-393126cc3ed3",
     "deadline": "2026-12-20 12:00",
     "status": "Published",
     "extension_count": 0,
     "number": "ت7ن/2026",
     "title": "تجهيز قابلو 3×150 ملم جهد 11ك.ف بكمية 5400 م"
+  },
+  "b804c151-66a3-4c2d-8e55-1a1f6da7ea11": {
+    "version_id": "e25cd987-70a5-4fa1-a5e1-ded8e6ff2dc8",
+    "deadline": "2026-12-20 13:00",
+    "status": "Published",
+    "extension_count": 2,
+    "number": "11-26-2397-D",
+    "title": "TWO INTEGRATED MOBILE LABORATORICS FOR THE EXPORTED CRUDE OIL SPECIFICATIONS FROM BASRA AND KHOR AL AMAYA OIL TERMINALS تجهيز مختبرين متكاملين متنقلين لتحليل مواصفات النفط الخام المصدر من مينائي البصرة وخور العمية النفطيين"
   },
   "23ebfa08-700e-478b-adf7-d809806eeb3e": {
     "version_id": "a004683f-bb2c-45c5-a16a-fdf1c1f8b84f",
@@ -622,6 +550,14 @@
     "extension_count": 0,
     "number": "MED -12-2026-Ab",
     "title": "مناقصة عامة لتجهيز الأدوية"
+  },
+  "1a8e250a-78cb-4281-8550-82fa22919a24": {
+    "version_id": "2cb1e848-47de-41d1-89bd-58ece5c4f4e1",
+    "deadline": "2026-12-21 10:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "2026/31",
+    "title": "نقل وتفريغ الطحين في محافظة واسط للمرة الثانية"
   },
   "bbe32608-958b-45a2-9804-2e17cfb8c7f9": {
     "version_id": "a10a2df5-16d6-4ed4-b26e-4b868f9fcea7",
@@ -704,7 +640,7 @@
     "title": "تجهيز مادة معطل الفناديوم لمحطة كهرباء القدس"
   },
   "91e79a48-b4e9-45ff-87e3-af629ed3e921": {
-    "version_id": "ecbfa1ba-3638-4fb7-aecf-85a42c8c0e90",
+    "version_id": "a28e04ee-5a91-4a19-b640-5189c38231ee",
     "deadline": "2026-12-21 12:00",
     "status": "Published",
     "extension_count": 0,
@@ -862,6 +798,14 @@
     "extension_count": 0,
     "number": "10 / 2026",
     "title": "تطوير محطة تعبئة وقود الحمزة الشرقي الحكومية"
+  },
+  "fb2dd3e5-7315-4a0f-9e79-f51019c948af": {
+    "version_id": "d2b96ba2-60d3-4510-bd26-8689b6a18c84",
+    "deadline": "2026-12-23 12:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "2026/4",
+    "title": "اعادة اعلان المناقصة المحلية 2026/4"
   },
   "71b4876f-388e-483f-81c1-2d0f95e5b69a": {
     "version_id": "92cbfcef-f0fb-467a-a4f2-effe6bf93ffe",
@@ -1047,6 +991,14 @@
     "number": "N-8-2026",
     "title": "تجهيز فلاتر هواء الضاغطة"
   },
+  "134ac991-a866-49f0-ad1f-d44564fab1af": {
+    "version_id": "fe79d450-5769-44cc-9196-735c893a4e7a",
+    "deadline": "2026-12-24 14:30",
+    "status": "Published",
+    "extension_count": 2,
+    "number": "SUP 87/2026/90",
+    "title": "مستلزمات جراحة القلب / نبيذة أساسي"
+  },
   "dceb9c34-f931-492c-bf15-935e21c3ed02": {
     "version_id": "bd2215fd-aab5-4e20-bdbe-7e7771ffc16e",
     "deadline": "2026-12-24 14:30",
@@ -1079,6 +1031,38 @@
     "number": "29/2026",
     "title": "تأهيل و تشغيل و صيانة محطة ديزلات القرنة"
   },
+  "a89f2a54-0ca3-479b-8ec8-92d7058389c1": {
+    "version_id": "befb5660-29e9-4656-9c59-bdf260931a82",
+    "deadline": "2026-12-27 10:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "2026/12",
+    "title": "تحميل وتفريغ وتنضيذ ورزم وخياطة مواد الشركةداخل مطحنةالمتنبي الحكومية للمرة الثالثة"
+  },
+  "bf9d5345-a261-4962-acf6-8f304c4083bb": {
+    "version_id": "c8ce431b-ba5b-4c77-88b2-287f9f8417f9",
+    "deadline": "2026-12-27 10:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "2026/40",
+    "title": "طبع وتحميل وتفريغ وتنضيد اكياس والنخالة الفارغة للمرة الاولى"
+  },
+  "6b07f1cc-e634-472e-b2b9-e5eaf4297823": {
+    "version_id": "56cc174a-1f6c-4339-b315-99f8d335c382",
+    "deadline": "2026-12-27 10:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "35/2026",
+    "title": "نقل منتسبين محطة كهرباء الكحلاء الغازية"
+  },
+  "52e581a2-286d-4cb9-bddd-b346658e17f4": {
+    "version_id": "22c981ed-f32a-4c21-9c2f-81a78b988c52",
+    "deadline": "2026-12-27 10:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "36/2026",
+    "title": "تجهيز و تبديل وصلات مضخات التبريد الرئيسية (C.WP) لمحطة كهرباء الناصرية البخارية"
+  },
   "a2e91835-7f2f-45dc-ab88-b580c9c43013": {
     "version_id": "1e0d0c51-7732-408f-af71-c9472b86cdb8",
     "deadline": "2026-12-27 10:00",
@@ -1110,6 +1094,14 @@
     "extension_count": 0,
     "number": "(17) لسنة 2026/استثمارية /2024",
     "title": "(تجهيز وتنفيذ محولة قدرة لمحطة القحطانية الثانوية (11/33) كف)قضاء البعاج ناحية القحطانية في محافظ نينوى"
+  },
+  "fe90ff47-18cd-4924-8cbb-6eef9aaf0001": {
+    "version_id": "98138ffa-39ed-4c01-8c33-0a3e2ca18e7e",
+    "deadline": "2026-12-27 12:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "2026/1",
+    "title": "تصميم وتجهيز وتنفيذ الخط الهوائي (KV6.6) لوحدة الغاز في الرميلة الشمالية"
   },
   "0664e980-3877-4744-9767-1919db238d0e": {
     "version_id": "d8342ae6-4bf3-4692-b817-ef20b2497ab1",
@@ -1151,6 +1143,14 @@
     "number": "L1S-154",
     "title": "اعادة نشر مناقصة تجهيز مواد كيمياوية صودا سائلة NaoH بكمية 700 طن ومادة حامض الهيدروكلوريك HCL بكمية 600 طن ومادة هايبو كلورات الصوديوم NAOCL بكمية 500 طن لمحطة كهرباء واسط الحرارية"
   },
+  "4da2ead1-c257-489b-a9ba-7498120c946a": {
+    "version_id": "39b1204e-0542-42d3-b667-f95d3caae2f5",
+    "deadline": "2026-12-27 12:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "ت4/2026",
+    "title": "تجهيز مقاييس الكترونية"
+  },
   "f7d0957c-8367-4b0e-965c-f26cdef4f8e4": {
     "version_id": "1e2d3d5e-fd02-4d87-a132-bd919b2a9ed5",
     "deadline": "2026-12-27 14:00",
@@ -1158,6 +1158,14 @@
     "extension_count": 1,
     "number": "اعلان رقم (6) لسنة 2026",
     "title": "إعلان فرصة استثمارية (مجمع سكني)"
+  },
+  "dcddeec6-9c3f-4c04-983c-d7d48759b18e": {
+    "version_id": "9051d66c-d6d0-4969-9f2f-1192d66c075d",
+    "deadline": "2026-12-28 10:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "2026/41",
+    "title": "تحميل وتفريغ وتعئبة وتنضيد ورزم وخياطة مواد الشركة داخل مطحنة بابل الحكومية للمرة الاولى"
   },
   "115f07c9-5a6c-48df-8e29-a85d59834e17": {
     "version_id": "38c68d56-1fd5-48b7-8faa-6729a161d215",
@@ -1191,6 +1199,22 @@
     "number": "1239/2026",
     "title": "صفائح من معدن البراص"
   },
+  "34376188-a5c3-4aaf-88fc-3009e902028d": {
+    "version_id": "a334d419-b56b-496e-a2c5-c93121d70e64",
+    "deadline": "2026-12-28 12:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "3 لسنة 2026",
+    "title": "تقديم خدمات واصدار وثيقة التأمين لبواخر الشركة (البصرة-المثنى-الحدباء) لدى نادي الحماية والتعويض غرب انكلترا"
+  },
+  "803aa115-1c2b-47c9-8a4e-7204feaedc80": {
+    "version_id": "d6249c58-7ce7-4772-b3b8-adfbbf61e321",
+    "deadline": "2026-12-28 12:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "4 لسنة 2026",
+    "title": "تقديمات خدمات واصدار وثيقة التأمين لبواخر الشركة ( بغداد-القرنة-الاصمعي) لدى نادي الحماية والتعويض التركي"
+  },
   "037d679e-92ae-42a5-8788-561a142f6bb2": {
     "version_id": "6de48553-9a47-44f1-99a1-b67e51ceef7d",
     "deadline": "2026-12-28 12:00",
@@ -1222,6 +1246,30 @@
     "extension_count": 0,
     "number": "8012/26/10",
     "title": "حديد تسليح"
+  },
+  "b7f1a98f-a89b-492c-8f0b-69a5e8a94142": {
+    "version_id": "25f85840-d0ea-4a82-be87-6c651b7ff6fd",
+    "deadline": "2026-12-29 12:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "9008/26/58",
+    "title": "مواد احتياطية لمنظومة SCADA للمحطات الفرعية لأنبوب غرب القرنة- الطوبة"
+  },
+  "d9c94d4b-e4ac-47d7-8515-224bab2bce32": {
+    "version_id": "0e941c77-c4c1-4112-8e9a-8568e8fb6c7c",
+    "deadline": "2026-12-29 12:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "ATU/5",
+    "title": "ATU/5"
+  },
+  "1d525e86-bd93-468c-aea9-45b5738fd390": {
+    "version_id": "79005b7e-aed2-4a80-b2e9-0ab6af2d5120",
+    "deadline": "2026-12-29 13:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "10F/2026",
+    "title": "تجهيز منظومات الغاز السائل للسيارات ذات سعة 4 سلندر مع كافة ملحقاتها وبدون خزان"
   },
   "76526d31-f7b1-4431-8282-962d51903b26": {
     "version_id": "315543f5-faa4-4974-9b82-6d9d48610196",
@@ -1487,6 +1535,14 @@
     "number": "4",
     "title": "مصنع لانتاج الانابيب الحديدية غير الملحومة"
   },
+  "59c292a8-807e-4166-995e-e1eb639ff021": {
+    "version_id": "57c3ade8-1897-45ee-85d4-29fe4bcb407d",
+    "deadline": "2027-01-10 12:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "5698\\1\\QR-01\\2025",
+    "title": "تجهيز الانابيب والملحقات الخاصة بمنظومة الانابيب الرابطة خارج وحدة ال(FCC) (الوحدة -71) في مصفى البصرة"
+  },
   "e8df0c26-b375-4934-a529-52adb52bc31e": {
     "version_id": "99c8bc07-d2df-49ab-ab64-cb73de6a0788",
     "deadline": "2027-01-10 12:00",
@@ -1502,6 +1558,22 @@
     "extension_count": 0,
     "number": "9",
     "title": "خط انتاج اسلاك اللحام مختلفة الانواع"
+  },
+  "1ee860f3-2c3d-4b4c-8dde-b7cc152b7e8e": {
+    "version_id": "1eccfafb-ad1e-4ab6-812f-4c6e1db6b3e3",
+    "deadline": "2027-01-10 12:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "ت7 /2026",
+    "title": "مناقصة تجهيز وتوصيل المواد الخاصة لخزان الماء 10000 م3 ذو سقف ثابت مع جميع ملحقاته في موقع مصفى البصرة"
+  },
+  "58182434-84a1-4a4f-a6ec-6860a5fbdb8a": {
+    "version_id": "7489c739-42c3-4059-95b2-1440039a5e8c",
+    "deadline": "2027-01-12 11:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "ش ن و -ت -26056",
+    "title": "مشروع منظومة الطاقة الشمسية لغرف الحراس في حقل عكاس"
   },
   "5422d3b3-e909-4b19-9342-826d62603a9f": {
     "version_id": "5e5c27f4-3070-4e1a-a96a-53da732b588c",
@@ -1526,6 +1598,22 @@
     "extension_count": 0,
     "number": "12/2026",
     "title": "إعلان فرصة استثمارية رقم (12/2026) (مجمع تجاري متعدد الطوابق)"
+  },
+  "e91a6cc8-076e-4ca5-b94e-2736b4df7655": {
+    "version_id": "6a8f1882-d47f-4cf2-b50e-ab90b80e1271",
+    "deadline": "2027-01-14 15:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "13/2026",
+    "title": "إعلان فرصة استثمارية رقم (13/2026) أسواق متعددة الاختصاصات"
+  },
+  "25435d44-61cf-49a9-acab-d9616b8653da": {
+    "version_id": "921af91b-92f9-4d8e-bf0b-e647864fcdeb",
+    "deadline": "2027-01-14 15:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "14/2026",
+    "title": "إعلان فرصة استثمارية رقم (14/2026) بناية متعددة الطوابق."
   },
   "957d526c-47b9-4dff-858b-0afd7973285e": {
     "version_id": "274dc221-2b3a-41f6-99ca-f883e10fda59",
