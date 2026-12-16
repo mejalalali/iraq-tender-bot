@@ -1,124 +1,4 @@
 {
-  "a91f2549-15db-4ba1-82bf-2a32ffba335a": {
-    "version_id": "421af999-832b-46c6-a207-ad906316172c",
-    "deadline": "2026-12-15 10:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "26/2026",
-    "title": "تجهيز مواد احتياطية لمنظومة معالجة المياه لمحطة كهرباء الرميلة الغازية"
-  },
-  "b9550c29-d955-4470-88f8-70df91bc7e47": {
-    "version_id": "4c94eb09-6082-4c72-b9b8-2510423d6e53",
-    "deadline": "2026-12-15 10:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "31/2026",
-    "title": "تجهيز منظومات قياس الغاز لمحطة كهرباء الرميلة الغازية"
-  },
-  "10cad0bb-395b-445e-83f3-6a09ed4ce6d8": {
-    "version_id": "8774b95d-dc6f-4863-b05f-41764ae81cee",
-    "deadline": "2026-12-15 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "1-2026",
-    "title": "تجهيز مضخات لولبية كاملة مع محرك كهربائي ( العدد 2)"
-  },
-  "ac5f5d99-4bb5-46ad-89db-ff2b8a621ab4": {
-    "version_id": "9290f221-6f65-4f6e-99fe-508baaae0654",
-    "deadline": "2026-12-15 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "119",
-    "title": "اعلان فرصة استثمارية"
-  },
-  "58135e68-6917-4e91-b177-f850a2e2114c": {
-    "version_id": "b69b0eb4-6184-4f61-80c2-e0c06f0b90b0",
-    "deadline": "2026-12-15 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "2 لسنة ٢٠٢٦",
-    "title": "إزالة الألواح البلاستيكية على الجدران والمواد المعجلة بالحريق"
-  },
-  "79e23542-d985-41e0-9e88-f278713fa0da": {
-    "version_id": "652b2320-19d1-428c-ac20-2ae2501c8cf0",
-    "deadline": "2026-12-15 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "2/2026",
-    "title": "نقل منتسبي مصنع ورق البصرة من محل سكناهم وبالعكس"
-  },
-  "77d30a0f-4273-4c2d-97ca-0af596ae8c15": {
-    "version_id": "e7003de0-a447-48d0-9e51-547ae53bb478",
-    "deadline": "2026-12-15 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "2027/1",
-    "title": "التعاقد مع شركة الدفع الالكتروني"
-  },
-  "e10f5895-75e5-41d3-8a92-fe7df3a1162b": {
-    "version_id": "32e750bc-d2e2-492c-9a3c-db7459685ea1",
-    "deadline": "2026-12-15 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "N-6-2026",
-    "title": "تجهيز وتنصيب منظومة الأطفاء الذاتي لمحطة النجف الغازية"
-  },
-  "3d1eb597-20a8-4785-8eeb-8831a85b286a": {
-    "version_id": "ccfe0c2d-86ee-4208-b98d-f817017b52d8",
-    "deadline": "2026-12-15 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "ت2026/11",
-    "title": "تجهيز قابلو 1×400 ملم 33 ك.ف بكمية 350.000 م"
-  },
-  "2bda4bf1-2927-4f86-a55b-ea6fe372b349": {
-    "version_id": "a3c74fce-505d-439e-8f89-4df46c676a34",
-    "deadline": "2026-12-15 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "ت2026/9",
-    "title": "تجهيز قابلو 3×150 ملم 11 ك.ف بكمية 200.000 م"
-  },
-  "c625ea07-bc57-4ebe-aec5-7dd4aeec86eb": {
-    "version_id": "5aea5972-62e9-4f81-9109-bf5e91f466e4",
-    "deadline": "2026-12-15 13:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "02-26-2389-D",
-    "title": "PNEWMATIC STOPPERS تجهيز سدادات هوائية"
-  },
-  "e4124857-d76f-4419-8db6-bd45d79d90ef": {
-    "version_id": "39899e7d-059f-4ee7-8c0b-888c16161970",
-    "deadline": "2026-12-15 13:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "13260405",
-    "title": "تجهيز مادة الصودا الكاوية القشرية"
-  },
-  "a38d8b5c-35d3-4115-8ce7-934919239b87": {
-    "version_id": "00ff17bb-2377-4959-badb-fbd1f6ca1f25",
-    "deadline": "2026-12-15 13:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "2452 - 2026",
-    "title": "SPARE COMPLETE GLOBE VALVES FOR TRAIN 1000&2000"
-  },
-  "92cb1e0e-6f47-4d44-bd87-e84da006e8e3": {
-    "version_id": "519a5380-fd04-4347-9a25-cbff31d0dc88",
-    "deadline": "2026-12-15 13:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "PRJ-26-2362-D",
-    "title": "BOC AUDIT CONSULTANT SERVICES نطاق خدمات الاستشاري التدقيقي لشركة نفط البصرة"
-  },
-  "48210b1d-4fec-4578-97b5-d61d3c908dbe": {
-    "version_id": "9553aed5-d877-49a7-8543-2e3e4db703c1",
-    "deadline": "2026-12-15 14:30",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "SUP 91 NUS/2026/97",
-    "title": "مستلزمات جراحة عصبية / نبيذة أساسي ونبيذة ثانوي"
-  },
   "69d2b7b7-3420-4ebd-a899-347aead676ad": {
     "version_id": "9c370cd4-9ea2-479e-ad49-c84bb3294c4b",
     "deadline": "2026-12-16 12:00",
@@ -895,6 +775,14 @@
     "number": "50L/2026",
     "title": "نقل منتسبي فرع غاز نينوى"
   },
+  "1bfadaec-eba3-4c4f-bc60-5efb37ce07da": {
+    "version_id": "6f910be8-c126-488b-bbf5-f6182b514031",
+    "deadline": "2026-12-23 13:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "9/م/ب ن م/ 2026",
+    "title": "تجهيز ونصب وربط وتشغيل خلية PCR عدد/24 لمشروع منظومتي التأريض ومانعة الصواعق في مستودع الطوبة النفطي"
+  },
   "0717704a-e351-434f-9306-26bf46a13d3e": {
     "version_id": "7dd21b9c-16d3-4904-bb79-857fe6a1ec68",
     "deadline": "2026-12-23 14:30",
@@ -959,6 +847,14 @@
     "number": "38/2026",
     "title": "فحص و صيانة مولدات الوحدات الغازية (GE Frame 9E) لمحطات (النجيبية - ذي قار - السماوة المركبة -شط البصرة)"
   },
+  "79435cc1-4fe8-44e3-b85b-240e7cc05205": {
+    "version_id": "96049771-a828-4a1a-9806-c628fcc3893a",
+    "deadline": "2026-12-24 12:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "2044/2026",
+    "title": "أعمال أنشاء وتأهيل متفرقة"
+  },
   "5785205d-892a-41d5-9874-fc83c4a863d7": {
     "version_id": "4bbe4775-027b-4fbb-bd3c-054f30399be0",
     "deadline": "2026-12-24 12:00",
@@ -990,6 +886,14 @@
     "extension_count": 0,
     "number": "N-8-2026",
     "title": "تجهيز فلاتر هواء الضاغطة"
+  },
+  "c005e593-cc96-4e1a-be01-3d355048b04f": {
+    "version_id": "24113401-f7ac-4a55-bd91-90ad8d9958f6",
+    "deadline": "2026-12-24 12:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "المناقصة د.ص /2026/2",
+    "title": "تجهيز محولات توزيع جهد (0.4/11( ك.ف سعة 400 ك.ف.ا وبعدد 55 محولة"
   },
   "134ac991-a866-49f0-ad1f-d44564fab1af": {
     "version_id": "fe79d450-5769-44cc-9196-735c893a4e7a",
@@ -1143,6 +1047,14 @@
     "number": "L1S-154",
     "title": "اعادة نشر مناقصة تجهيز مواد كيمياوية صودا سائلة NaoH بكمية 700 طن ومادة حامض الهيدروكلوريك HCL بكمية 600 طن ومادة هايبو كلورات الصوديوم NAOCL بكمية 500 طن لمحطة كهرباء واسط الحرارية"
   },
+  "db2a30b0-44be-4798-a56b-c2690f0cded1": {
+    "version_id": "36c7de24-f033-47ce-b4f9-113de20339ce",
+    "deadline": "2026-12-27 12:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "المناقصة د.ص /2026/3",
+    "title": "تنفيذ الاعمال المدنية والكهربائية لمحطتي الاصلاح والنواب"
+  },
   "4da2ead1-c257-489b-a9ba-7498120c946a": {
     "version_id": "39b1204e-0542-42d3-b667-f95d3caae2f5",
     "deadline": "2026-12-27 12:00",
@@ -1255,6 +1167,14 @@
     "number": "9008/26/58",
     "title": "مواد احتياطية لمنظومة SCADA للمحطات الفرعية لأنبوب غرب القرنة- الطوبة"
   },
+  "604d56bb-830d-49f2-a533-c3471871df78": {
+    "version_id": "47024496-8c61-45c0-a5b3-1c0cbfad07ae",
+    "deadline": "2026-12-29 12:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "9016/26/40",
+    "title": "منظومة مناداة"
+  },
   "d9c94d4b-e4ac-47d7-8515-224bab2bce32": {
     "version_id": "0e941c77-c4c1-4112-8e9a-8568e8fb6c7c",
     "deadline": "2026-12-29 12:00",
@@ -1342,6 +1262,14 @@
     "extension_count": 0,
     "number": "935/2025",
     "title": "تجهيز سيارات اطفاء عدد 8"
+  },
+  "3b48f88a-c8ac-4326-b722-448898ec5986": {
+    "version_id": "caf58dba-40f3-4f37-992b-9b7f2abf95e6",
+    "deadline": "2027-01-03 14:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "1/2026",
+    "title": "تأمين عمال تنظيف لبناية الادارة العامة والمواقع التابعة لها في دائرة مدينة الطب"
   },
   "7f99777a-93d4-4e7a-b7ca-0791bc215f5b": {
     "version_id": "494b5179-9013-4d66-91a4-279ae4ef2b36",
