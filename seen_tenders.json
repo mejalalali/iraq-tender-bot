@@ -1,44 +1,4 @@
 {
-  "5cca0958-265b-4ef1-a873-d4eb6793413f": {
-    "version_id": "8821b552-f717-414b-b547-3a29420adb21",
-    "deadline": "2026-12-17 10:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "28/2026",
-    "title": "تجهيز مبادلات حرارية عدد (4) لمنظومة تزيت التورباين لمحطة كهرباء ذي قار المركبة"
-  },
-  "9288f33f-5fed-4ea8-b499-2b272088a888": {
-    "version_id": "ffa2ea06-173e-43e1-bd93-05e46330628e",
-    "deadline": "2026-12-17 10:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "32/2026",
-    "title": "تأهيل منظومة معالجة الوقود الثقيل FOTP لمحطة كهرباء شط البصرة و الشعيبة الغازية"
-  },
-  "aa68a43d-33a8-4a89-baa2-6ccfcf767003": {
-    "version_id": "77e10e25-1a23-449e-bd9a-46ca402b1340",
-    "deadline": "2026-12-17 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "120",
-    "title": "اعلان فرصة استثمارية"
-  },
-  "6a523745-e652-4ddf-aac9-3963e00d1910": {
-    "version_id": "99ed81b1-2855-4fc0-88e5-47cd031400aa",
-    "deadline": "2026-12-17 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "13/2026",
-    "title": "تجهيز مديرية البنى التحتية بالمواد الأولية والأجهزة الكهربائية لمعمل تصنيع الدواليب والاسرة"
-  },
-  "e3dc968d-083b-4810-a3a4-280ea471456e": {
-    "version_id": "080684a0-5e5c-4ff8-943a-90c46f761211",
-    "deadline": "2026-12-17 14:30",
-    "status": "Published",
-    "extension_count": 1,
-    "number": "SUP 91 GSU/2026/58R1",
-    "title": "مستلزمات جراحة عامة / معمرة أساسي"
-  },
   "3a9a69e6-c538-4174-b799-7fd26961ca19": {
     "version_id": "71ab6f52-49e5-470b-95a6-1c246acee51e",
     "deadline": "2026-12-18 12:00",
@@ -103,6 +63,14 @@
     "number": "(14) لسنة 2026/استثمارية /2024",
     "title": "تبليط الطريق الرابط بين مركز قضاء الحمدانية وقرى ( كبرلي ، بدنة كبير ، بدنة صغير ، شيخ امير ، زهرة خاتون ) بطول 5 كم في محافظة نينوى"
   },
+  "c19fb2e9-2405-4a84-82f0-102f13a4a334": {
+    "version_id": "4f7f93c5-41a9-4e9c-97c2-377fa5318062",
+    "deadline": "2026-12-20 12:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "4/2026",
+    "title": "مناقصة تحميل وتفريغ الحبوب في فرع كركوك"
+  },
   "0e55bd9a-a943-4ba6-8356-59c51660f43b": {
     "version_id": "9d54c52a-9f16-4ad5-8f86-ef405dc1d296",
     "deadline": "2026-12-20 12:00",
@@ -160,7 +128,7 @@
     "title": "تجهيز أعمدة حديدية مدورة مغلونة (13) م مختلفة مع الملحقات"
   },
   "a12c86a5-6a8e-4f86-9467-af3764994ff6": {
-    "version_id": "4f15e305-8637-46cc-96e6-93a22db3a125",
+    "version_id": "1a8dfead-2116-4e2a-a1b2-715d48bdb1a0",
     "deadline": "2026-12-20 12:00",
     "status": "Published",
     "extension_count": 0,
@@ -277,14 +245,6 @@
     "status": "Published",
     "extension_count": 1,
     "number": "2026/8",
-    "title": "مناقصة عامة لتجهيز الأدوية"
-  },
-  "973a7570-aba5-4fef-b46b-69204a2029b9": {
-    "version_id": "f82af3a4-a010-4ec0-a1c0-ee9903e1978d",
-    "deadline": "2026-12-20 14:30",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "MED -12-2026-Ab",
     "title": "مناقصة عامة لتجهيز الأدوية"
   },
   "1a8e250a-78cb-4281-8550-82fa22919a24": {
@@ -487,14 +447,6 @@
     "number": "SUP 87/2026/91",
     "title": "مستلزمات كهروفسلجة القلب"
   },
-  "c3ae3fdd-7d2d-4834-afa6-91189e04d12b": {
-    "version_id": "c7fef51d-69b2-45e3-8c02-e167d92b06c7",
-    "deadline": "2026-12-22 14:30",
-    "status": "Published",
-    "extension_count": 1,
-    "number": "SUP 91 NUS/2026/94",
-    "title": "مستلزمات جراحة العصبية / نبيذة أساسي +معمرة ثانوي+معمرة أساسي"
-  },
   "ef9e2dfa-7276-4b69-961c-0398ebcf454f": {
     "version_id": "1480ab4a-119f-4864-a942-fbe48b4ebe2b",
     "deadline": "2026-12-23 12:00",
@@ -653,14 +605,6 @@
     "status": "Published",
     "extension_count": 0,
     "number": "MED - 14-2026-Aa",
-    "title": "مناقصة عامة لتجهيز الأدوية"
-  },
-  "ac2ae5fe-dec9-4ee4-b98b-ffc42d0f2e73": {
-    "version_id": "5e8a936a-72ba-4040-a0eb-6752b99d9441",
-    "deadline": "2026-12-23 14:30",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "MED -9-2026-Ac",
     "title": "مناقصة عامة لتجهيز الأدوية"
   },
   "92d58153-8609-46d1-b8f3-c3cb395b9aff": {
@@ -911,6 +855,14 @@
     "number": "اعلان رقم (6) لسنة 2026",
     "title": "إعلان فرصة استثمارية (مجمع سكني)"
   },
+  "973a7570-aba5-4fef-b46b-69204a2029b9": {
+    "version_id": "dae90605-7b01-44bd-9654-e2ad1bfef35e",
+    "deadline": "2026-12-27 14:30",
+    "status": "Published",
+    "extension_count": 1,
+    "number": "MED -12-2026-Ab",
+    "title": "مناقصة عامة لتجهيز الأدوية"
+  },
   "dcddeec6-9c3f-4c04-983c-d7d48759b18e": {
     "version_id": "9051d66c-d6d0-4969-9f2f-1192d66c075d",
     "deadline": "2026-12-28 10:00",
@@ -1087,6 +1039,14 @@
     "number": "(3)لسنة 2026/استثمارية/2023",
     "title": "معالجة اختناقات الشبكات الكهربائية في تلكيف المرحلة الاولى والثانية /في محافظة نينوى"
   },
+  "06090a8b-474b-4548-b08b-2f8b343f1ff5": {
+    "version_id": "72a955e8-3a13-4523-b0c3-c11ef4416e92",
+    "deadline": "2026-12-30 12:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "2/م/2026",
+    "title": "تشييد خططوط 33 ك ف ثنائي الدائرة من محطة الجبايش الرئيسية 132/33 ك ف لتغذية محطات قضاء الفهود"
+  },
   "52d2d6f6-4337-4e41-a9ff-9d6d1bedb230": {
     "version_id": "241bf204-518d-42b1-9279-01551db00627",
     "deadline": "2026-12-30 12:00",
@@ -1111,6 +1071,30 @@
     "number": "L1S-165",
     "title": "صيانة وفحص مولدة الوحدة التوليدية الخامسة لمحطة كهرباء واسط"
   },
+  "2082a5aa-0946-4b33-a2cd-c96358805f81": {
+    "version_id": "6c4d0b10-da58-4b97-9b60-e30b04463298",
+    "deadline": "2026-12-30 14:30",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "LAB 34-2026-11AA",
+    "title": "أحتياج محاليل جهاز الفحص الجيني للكشف المبكر عن التدرن"
+  },
+  "f1b7c935-1ae4-4593-b6a3-3e4d49307dbd": {
+    "version_id": "ba36e050-d605-4c2b-98f3-8a1d0898afb6",
+    "deadline": "2026-12-30 14:30",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "LAB 86-2026-12-AA",
+    "title": "مستلزمات ( أمراض الدم )"
+  },
+  "ac2ae5fe-dec9-4ee4-b98b-ffc42d0f2e73": {
+    "version_id": "e1d5b999-300d-444a-904b-cba09f6b96d6",
+    "deadline": "2026-12-30 14:30",
+    "status": "Published",
+    "extension_count": 1,
+    "number": "MED -9-2026-Ac",
+    "title": "مناقصة عامة لتجهيز الأدوية"
+  },
   "1fd95d01-441f-453d-b236-f13a7a21e744": {
     "version_id": "96f92eda-deaf-4356-826d-3b538d89dd34",
     "deadline": "2026-12-31 12:00",
@@ -1118,6 +1102,14 @@
     "extension_count": 0,
     "number": "5558 \\ IR-01 \\ 2026 \\ REV.01",
     "title": "تصميم وتجهيز واختبار وفحص وتهيئة وتشغيل منظومات قياس مستوى الخزان الرادارية (عدد3) مع الصمامات الكهربائية والاجهزة الحلقية المرتبطة بها ومنظومات التصريف الالي ومنظومة السيطرة وملحقاتها لمشروع تصميم وتجهيز وتنفيذ خزانات النفط الخام سعة 30000م3 عدد 3 ومضخات عدد 2 في مصفى البصرة"
+  },
+  "eb4f13e7-1355-4ae4-b550-a603b0eb2698": {
+    "version_id": "685491f7-bbad-4223-b505-bfcf56bd9446",
+    "deadline": "2026-12-31 14:30",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "2026/9",
+    "title": "مناقصة عامة لتجهيز الأدوية"
   },
   "387c99aa-31d1-44b3-a379-0748cc1f8648": {
     "version_id": "bac779d2-eb20-4007-bda7-c1f466d17a39",
@@ -1182,6 +1174,14 @@
     "extension_count": 0,
     "number": "SUP 91 NUS/2026/79R",
     "title": "مستلزمات جراحة عصبية / نبيذة أساسي"
+  },
+  "c3ae3fdd-7d2d-4834-afa6-91189e04d12b": {
+    "version_id": "60a9a73b-c5c1-46fb-8b30-956cde71a273",
+    "deadline": "2027-01-05 14:30",
+    "status": "Published",
+    "extension_count": 2,
+    "number": "SUP 91 NUS/2026/94",
+    "title": "مستلزمات جراحة العصبية / نبيذة أساسي +معمرة ثانوي+معمرة أساسي"
   },
   "008a557c-7956-4742-b6fb-9e57caec96e9": {
     "version_id": "f1c841f9-22e8-41fa-aa07-00746c52e7e2",
@@ -1383,6 +1383,14 @@
     "number": "ت7 /2026",
     "title": "مناقصة تجهيز وتوصيل المواد الخاصة لخزان الماء 10000 م3 ذو سقف ثابت مع جميع ملحقاته في موقع مصفى البصرة"
   },
+  "4ba91302-629d-42ab-a3b5-c26d3e6579af": {
+    "version_id": "f6a02630-a917-4993-8d38-93ba982a6311",
+    "deadline": "2027-01-11 13:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "2429 - 2026",
+    "title": "INTERGRATED CALIBRATION BENCH FOR AUXILIARY DEVICES"
+  },
   "58182434-84a1-4a4f-a6ec-6860a5fbdb8a": {
     "version_id": "7489c739-42c3-4059-95b2-1440039a5e8c",
     "deadline": "2027-01-12 11:00",
@@ -1390,6 +1398,14 @@
     "extension_count": 0,
     "number": "ش ن و -ت -26056",
     "title": "مشروع منظومة الطاقة الشمسية لغرف الحراس في حقل عكاس"
+  },
+  "513dba49-986c-4c09-911f-8db1c7a60da3": {
+    "version_id": "4f92964e-cdd9-43d8-b5c9-a87f89c600df",
+    "deadline": "2027-01-13 13:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "9726045",
+    "title": "تصنيع وتجهيز الاجزاء الداخلية للمفاعلين 04-R-01,03-R-01"
   },
   "0717704a-e351-434f-9306-26bf46a13d3e": {
     "version_id": "f85579c1-9840-46f7-b51f-3b1aa5f1e320",
