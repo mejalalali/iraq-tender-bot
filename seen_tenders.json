@@ -1,428 +1,4 @@
 {
-  "3a9a69e6-c538-4174-b799-7fd26961ca19": {
-    "version_id": "71ab6f52-49e5-470b-95a6-1c246acee51e",
-    "deadline": "2026-12-18 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "4052",
-    "title": "مجمع تجاري في قضاء الصويرة"
-  },
-  "cb5cc0b7-c4a8-42e0-af81-8e9ad6f34abf": {
-    "version_id": "580c4212-376a-4cc1-a76b-6689f7134aa5",
-    "deadline": "2026-12-20 10:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "2026/9",
-    "title": "نقل وتفريغ الطحين في محافظة البصرة للمرة الثالثة"
-  },
-  "0497e40b-e9df-496b-8dca-ef4958cbeda8": {
-    "version_id": "1f722118-82b0-474c-ab2f-0b8a3122d4fd",
-    "deadline": "2026-12-20 10:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "23/2026",
-    "title": "تجهيز نوزلات UP Stream لمحطة كهرباء الرميلة الغازية"
-  },
-  "7141e24f-03ba-4201-92cb-7862e49b4350": {
-    "version_id": "0dbe796d-74d0-4b28-a7d7-eaaf3113c1d7",
-    "deadline": "2026-12-20 10:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "27/2026",
-    "title": "تجهيز سلاسل عزل محولات الضغط العالي (Bushing -400KV) عدد (12) لمحطة كهرباء الكحلاء الغازية"
-  },
-  "74448f46-9a80-4b4a-b75f-ffd0bff858bc": {
-    "version_id": "32fbfda7-1477-494f-8d61-d79b3ae0010a",
-    "deadline": "2026-12-20 11:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "PL/M/8/2026",
-    "title": "تجهيز مضخات اطفاء مع محركات كهربائية وديزل كاملة مع مواد احتياطية"
-  },
-  "8fe1c754-1745-41d2-9fde-8569619ccf2a": {
-    "version_id": "5c1217c3-e382-4e66-914b-5a8bbfbf8adf",
-    "deadline": "2026-12-20 11:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "ش ن و /هـ/26080",
-    "title": "تاهيل بناية ادارة الشركة"
-  },
-  "38a6fadb-3034-4199-9f77-24ea6c1fb32f": {
-    "version_id": "9079c8ad-2958-4515-b04a-77468370b3fe",
-    "deadline": "2026-12-20 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "(13) لسنة 2026/استثمارية /2024",
-    "title": "تجهيز وتنفيذ مجرى مياه امطار وشبكات ماء في قرية خزنة تبة / ناحية برطلة في محافظة نينوى"
-  },
-  "3e33c561-cdc2-4251-9c63-c71e1f5bc349": {
-    "version_id": "a08e446e-3058-4f31-acad-dc262725fbae",
-    "deadline": "2026-12-20 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "(14) لسنة 2026/استثمارية /2024",
-    "title": "تبليط الطريق الرابط بين مركز قضاء الحمدانية وقرى ( كبرلي ، بدنة كبير ، بدنة صغير ، شيخ امير ، زهرة خاتون ) بطول 5 كم في محافظة نينوى"
-  },
-  "c19fb2e9-2405-4a84-82f0-102f13a4a334": {
-    "version_id": "4f7f93c5-41a9-4e9c-97c2-377fa5318062",
-    "deadline": "2026-12-20 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "4/2026",
-    "title": "مناقصة تحميل وتفريغ الحبوب في فرع كركوك"
-  },
-  "0e55bd9a-a943-4ba6-8356-59c51660f43b": {
-    "version_id": "9d54c52a-9f16-4ad5-8f86-ef405dc1d296",
-    "deadline": "2026-12-20 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "4/2026",
-    "title": "تجهيز كويلات حديد مختلف القياسات نوع كاربون ستيل"
-  },
-  "de64e83d-8333-416d-bb5e-5a6a675dfccf": {
-    "version_id": "0736545d-0031-473d-9585-cef62d67adba",
-    "deadline": "2026-12-20 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "52-2026",
-    "title": "تجهيز مضخة طاردة عن المركز كاملة مع موادها الاحتياطية"
-  },
-  "a4de1444-a145-4fcc-aec4-d4e54b778954": {
-    "version_id": "5b89daca-0c74-4200-aa38-230f53794de0",
-    "deadline": "2026-12-20 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "7-تجهيز-2026 للمرة الاولى",
-    "title": "تجهيز قناني ماء شرب معبئة ومعقمة بالاوزون وحسب المواصفات العالمية وخاضعة للسيطرة النوعية سعة 330 مللتر ....."
-  },
-  "5eb1f9b5-8c7a-4ba1-b208-c5f386e99ead": {
-    "version_id": "56da83f3-80bb-4cf4-8e2b-7a2e6c6af695",
-    "deadline": "2026-12-20 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "L1S-157",
-    "title": "تصنيع وتجهيز ناشرات الوقود وموجهات الهواء لمراجل وحدات المرجلة الاولى لقسم المرجل لمحطة كهرباء واسط الحرارية"
-  },
-  "4a2ea0c5-ac86-4adb-b077-4361ea4ef98b": {
-    "version_id": "ae40a405-f824-4012-8e22-e34f8ffcb152",
-    "deadline": "2026-12-20 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "ت2026/17",
-    "title": "إيصال التيار الكهربائي الى مشروع مستشفى الحكيم العام في محافظة النجف الاشرف ( أجور عمل فقط)"
-  },
-  "8ad42b83-123a-4a94-b1c9-e19a58026398": {
-    "version_id": "c359d834-238b-4c39-bc51-447aae779d72",
-    "deadline": "2026-12-20 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "ت2026/5",
-    "title": "تجهيز محولات توزيع جهد (0.4/11) ك.ف سعة400 كفا ذات ملف نحاسي بكمية 4000 محولة"
-  },
-  "c445db54-9e3a-446f-b605-efd15300f649": {
-    "version_id": "62a3c819-b4d1-4703-b5e3-88032f379df5",
-    "deadline": "2026-12-20 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "ت2026/7",
-    "title": "تجهيز أعمدة حديدية مدورة مغلونة (13) م مختلفة مع الملحقات"
-  },
-  "a12c86a5-6a8e-4f86-9467-af3764994ff6": {
-    "version_id": "1a8dfead-2116-4e2a-a1b2-715d48bdb1a0",
-    "deadline": "2026-12-20 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "ت3ن/2026",
-    "title": "تجهيز محولات توزيع جهد 0.4/11 كف سعة 250 كفا بكمية 65 محولة"
-  },
-  "961dff48-903b-4e73-bcc5-2ffbddd32b02": {
-    "version_id": "189769ea-9c22-4818-aefc-610e7e0df620",
-    "deadline": "2026-12-20 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "ت4ب/2026",
-    "title": "تجهيز سلك المنيوم حجم 95 ملم بكمية 400.000م"
-  },
-  "07979c50-59cf-4c42-9fbb-5d5fb9098076": {
-    "version_id": "fd85b8de-413e-4028-9416-8d1ac653a476",
-    "deadline": "2026-12-20 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "ت4د/2026",
-    "title": "تجهيز أعمدة مدورة ض.ع 11م مع الملحقات بكمية 1052"
-  },
-  "10360144-e0ac-47d5-be5b-930f2bfd391d": {
-    "version_id": "1bd743a4-9121-4c4d-aa01-6944eb1eb8e2",
-    "deadline": "2026-12-20 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "ت4ك/2026",
-    "title": "تجهيز عمود حديد مغلون مدور ضع .ع 11م مع الملحقات عدد/1000"
-  },
-  "e536413b-08bb-4f0e-bc8a-75b86489f4e3": {
-    "version_id": "637591a8-ba2d-4803-89b2-f796b9d4fecd",
-    "deadline": "2026-12-20 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "ت4ن/2026",
-    "title": "تجهيز عمود حديد مغلون مدور ض.ع 11م مع الملحقات عدد/1040"
-  },
-  "a2db0676-1bb1-45b7-8d08-9755abc3c620": {
-    "version_id": "e09bb72a-653c-4db6-bdb0-552242ac26cd",
-    "deadline": "2026-12-20 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "ت5ب/2026",
-    "title": "تجهيز قابلو 1×400 ملم جهد33 ك.ف بكمية 6800م"
-  },
-  "8f9ddc69-8992-4d4b-8dce-5bdca0a37572": {
-    "version_id": "d60a1315-c19d-416d-a386-32183e462ab7",
-    "deadline": "2026-12-20 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "ت5د/2026",
-    "title": "تجهيز قابلو (3×150) ملم جهد 11كي في بكمية 5500م"
-  },
-  "847204dc-ce5a-467b-9ed9-057afe4aa228": {
-    "version_id": "d8bb37bf-1afa-4f2c-a2ab-381c38b87482",
-    "deadline": "2026-12-20 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "ت6ب/2026",
-    "title": "تجهيز قابلو (3×150) ملم جهد 11 ك. ف بكمية 5750"
-  },
-  "8b073d50-e24f-44d6-a781-61a4a451168c": {
-    "version_id": "8339b56d-ed95-4ca4-8506-f12fe2bccc8a",
-    "deadline": "2026-12-20 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "ت6ن/2026",
-    "title": "تجهيز قابلو 1×400ملم جهد 33ك.ف بكمية 6500م"
-  },
-  "69ec9a31-418b-4dab-88a9-4801b8946c67": {
-    "version_id": "bcc05fa8-1c55-43d1-b06f-393126cc3ed3",
-    "deadline": "2026-12-20 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "ت7ن/2026",
-    "title": "تجهيز قابلو 3×150 ملم جهد 11ك.ف بكمية 5400 م"
-  },
-  "b804c151-66a3-4c2d-8e55-1a1f6da7ea11": {
-    "version_id": "e25cd987-70a5-4fa1-a5e1-ded8e6ff2dc8",
-    "deadline": "2026-12-20 13:00",
-    "status": "Published",
-    "extension_count": 2,
-    "number": "11-26-2397-D",
-    "title": "TWO INTEGRATED MOBILE LABORATORICS FOR THE EXPORTED CRUDE OIL SPECIFICATIONS FROM BASRA AND KHOR AL AMAYA OIL TERMINALS تجهيز مختبرين متكاملين متنقلين لتحليل مواصفات النفط الخام المصدر من مينائي البصرة وخور العمية النفطيين"
-  },
-  "23ebfa08-700e-478b-adf7-d809806eeb3e": {
-    "version_id": "a004683f-bb2c-45c5-a16a-fdf1c1f8b84f",
-    "deadline": "2026-12-20 13:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "13260431",
-    "title": "تجهيز Neutralizer Amine"
-  },
-  "a4d8c0f8-a38d-4376-80ef-3bd063cbf59f": {
-    "version_id": "0218c406-4f64-48de-a92b-b64630a338cf",
-    "deadline": "2026-12-20 14:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "رقم ( 9 لسنة 2026 ) اشغال",
-    "title": "تجهيز ونصب مجمع ماء سعة 200م3 / ساعة في ناحية الرحالية"
-  },
-  "c0f4e4f6-2e6f-4c7b-8708-b58c68dc70e2": {
-    "version_id": "2646a4c6-2cfc-4130-925a-e0ca8852f87b",
-    "deadline": "2026-12-20 14:30",
-    "status": "Published",
-    "extension_count": 1,
-    "number": "2026/7",
-    "title": "مناقصة عامة لتجهيز الأدوية"
-  },
-  "0faf8bc2-4883-4499-b97b-07d8c0f8ff6a": {
-    "version_id": "339535ac-8fe7-4184-a91c-0f9572bc6d94",
-    "deadline": "2026-12-20 14:30",
-    "status": "Published",
-    "extension_count": 1,
-    "number": "2026/8",
-    "title": "مناقصة عامة لتجهيز الأدوية"
-  },
-  "1a8e250a-78cb-4281-8550-82fa22919a24": {
-    "version_id": "2cb1e848-47de-41d1-89bd-58ece5c4f4e1",
-    "deadline": "2026-12-21 10:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "2026/31",
-    "title": "نقل وتفريغ الطحين في محافظة واسط للمرة الثانية"
-  },
-  "bbe32608-958b-45a2-9804-2e17cfb8c7f9": {
-    "version_id": "a10a2df5-16d6-4ed4-b26e-4b868f9fcea7",
-    "deadline": "2026-12-21 10:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "24/2026",
-    "title": "تجهيز معطل الفناديوم لمحطة كهرباء ذي قار المركبة"
-  },
-  "bf053492-33ae-4036-b9a3-ad55d37c9170": {
-    "version_id": "d7f8a8eb-d499-4968-be3e-704b8301da57",
-    "deadline": "2026-12-21 10:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "34/2026",
-    "title": "تأهيل قواعد القابلوات المتضررة وقنوات الامطار والقواعد في الشبكة لمحطة كهرباء الناصرية البخارية"
-  },
-  "bfd21b1c-9673-484f-a251-37a88d362ae9": {
-    "version_id": "ded9bbbe-e1c4-4491-abee-16a7967cc069",
-    "deadline": "2026-12-21 10:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "40/2026",
-    "title": "تجهيز معطل الفناديوم لمحطة كهرباء السماوة المركبة"
-  },
-  "19d431d2-8ce1-4ea9-86d4-1f5819f352b2": {
-    "version_id": "aadeea1a-2ed1-40bb-b677-71e99dd4160f",
-    "deadline": "2026-12-21 10:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "41/2026",
-    "title": "تجهيز معطل الفناديوم لمحطة كهرباء النجيبية الغازية"
-  },
-  "0a82d760-b137-41d1-bfc8-1a2d428b13a3": {
-    "version_id": "e0d188d2-0983-4d22-9fa2-091eebc105b7",
-    "deadline": "2026-12-21 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "2026/ت12",
-    "title": "استحداث مغذي دبل سيركت الى متنقلة المواكب المقترحة 33/11 كف من محطة الإطارات 132/33 كف إجور عمل فقط"
-  },
-  "b5b09b0d-e1ea-40a6-aaec-2345539a0e19": {
-    "version_id": "ee2be8b1-7647-41be-9d85-a74bdfa36709",
-    "deadline": "2026-12-21 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "2026/ت14",
-    "title": "مغذى مزدوج 33كف لتغذية محطة الامل ( المروج) جهد 33/11 كف من متنقلة الانتفاضة المقترحة 132/33 كف أجور عمل فقط"
-  },
-  "5e4d2e0b-f950-413e-aaf6-cd6dc701daeb": {
-    "version_id": "e90bb990-a096-4114-82e1-53013e729c87",
-    "deadline": "2026-12-21 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "38/2026",
-    "title": "تجهيز ازرار تشغيل و اطفاء"
-  },
-  "f897b374-c472-4a76-897a-c32240098eb1": {
-    "version_id": "b3eb6629-ab49-40f4-b2ed-672ea2c8f8d6",
-    "deadline": "2026-12-21 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "9001/26/13",
-    "title": "تجهيز تجهيزات السلامة الشخصية (اعلان ثان)"
-  },
-  "2faeb6cc-3534-437b-a134-8ad79c2f1f89": {
-    "version_id": "0434469d-a2d6-4aad-95c1-2d579728b67f",
-    "deadline": "2026-12-21 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "L1G-117",
-    "title": "تجهيز مادة معطل الفناديوم لمحطة كهرباء القدس"
-  },
-  "91e79a48-b4e9-45ff-87e3-af629ed3e921": {
-    "version_id": "a28e04ee-5a91-4a19-b640-5189c38231ee",
-    "deadline": "2026-12-21 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "L2G-055",
-    "title": "اعادة اعلان مناقصة تأهيل مواد المسار الحار لترابين الوحدات 1و2 لمحطة كهرباء الصدر الغازية للمرة الثالثة"
-  },
-  "7480a2cb-8ef0-4c23-955f-9d425e9f28bb": {
-    "version_id": "4b7fd0e1-614c-41b1-8ed9-ec8a2c236cd1",
-    "deadline": "2026-12-21 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "ت2026/3",
-    "title": "تصليح محولات توزيع جهد 0.4/11 كف مختلفة السعات"
-  },
-  "66041c29-fa09-4f28-9444-e479511ecc4e": {
-    "version_id": "d59b0096-31c4-4730-be52-8326411a3d44",
-    "deadline": "2026-12-21 13:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "13260428",
-    "title": "Mono Ethanol Amine"
-  },
-  "22caffad-c257-4e19-83e1-fd7ff84c0d51": {
-    "version_id": "c9e3194d-5719-4eaf-bc44-6ef031c0567f",
-    "deadline": "2026-12-21 13:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "13260430",
-    "title": "تجهيز Perchloro Ethylene PCE"
-  },
-  "2f716875-6d04-49bc-bae4-223254cc7c13": {
-    "version_id": "81474414-8af5-4506-b62a-bd09d2b20667",
-    "deadline": "2026-12-21 14:30",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "SUP 91 NUS/2026/63R1",
-    "title": "مستلزمات جراحة عصبية / معمرة أساسي ومعمرة ثانوي"
-  },
-  "90cbf76b-99f3-4474-9162-2ee62a32ba66": {
-    "version_id": "e982ad48-f37d-4704-9d5e-9589a157cf53",
-    "deadline": "2026-12-21 14:30",
-    "status": "Published",
-    "extension_count": 1,
-    "number": "SUP 91 NUS/2026/92",
-    "title": "مستلزمات جراحة العصبية / معمرة أساسي"
-  },
-  "bc977ac3-699a-45db-8755-6985b42b313a": {
-    "version_id": "d09fcf5f-8f20-4712-b540-9f5bcacb56e9",
-    "deadline": "2026-12-22 10:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "( MOE-HQ13 / 2026) / اعلان للمرة الثانية",
-    "title": "(شراء الطاقة الكهربائية لصالح وزارة الكهرباء عبر محطات عائمة \"البارجات\" بحمل 500 ميكاواط ترسو في محافظة البصرة في موقعي (خور الزبير 300 ميكاواط) و (ام قصر 200 ميكاواط))"
-  },
-  "a44008e3-f287-446b-8dc5-70540d575200": {
-    "version_id": "ce4ecbe8-a9c5-44a9-9f00-37ed85b450b4",
-    "deadline": "2026-12-22 10:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "LMD-16/2026",
-    "title": "تنفيذ اعمال مدنية انشاء ملحق طابق ارضي واستعلامات لبناية مقر فرع توزيع كهرباء شمال ديالى"
-  },
-  "ac34ed3f-baab-458b-aff2-7bfe96613f4f": {
-    "version_id": "bc298e78-7924-413d-824e-cd16f7353a8e",
-    "deadline": "2026-12-22 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "1211/2026",
-    "title": "ELECTRICAL MATERIALS"
-  },
-  "00eda26e-948a-44d9-89c4-f21b6755df06": {
-    "version_id": "7d5c06b5-8c73-473c-a6a8-000c07a0d887",
-    "deadline": "2026-12-22 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "2 لسنة 2026",
-    "title": "اصدار وادارة بطاقات الدفع الالكتروني لمصرف الرشيد"
-  },
-  "65d10ed3-6ade-4c00-947a-b47a64e942e3": {
-    "version_id": "3bc5ec72-825e-420d-a5a7-55bf843b2a8d",
-    "deadline": "2026-12-22 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "5558\\ PR-01 \\2026",
-    "title": "تجهيز معدات الحريق مع كافة الملحقات &تصميم وتجهيز منظومة الاطفاء الذاتي المتكاملة لمشروع تصميم وتجهيز وتنفيذ خزانات النفط الخام عدد(3)سعة (30000)ثلاثون الف م3 ومضخات عدد(2)في مصفى البصرة"
-  },
-  "2b2d35bb-1073-4a5e-9697-2384d07f81f1": {
-    "version_id": "6b0d0359-63c0-40fe-8320-90711ed94ce2",
-    "deadline": "2026-12-22 12:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "7 / 2026",
-    "title": "انشاء محطة تعبئة وقود صدر اليوسفية الحكومية"
-  },
   "f025da85-d6da-4ec0-b52c-4aac4451c67d": {
     "version_id": "a02268cf-01f5-49f2-b0f3-fabbb51f8f8f",
     "deadline": "2026-12-22 14:00",
@@ -430,22 +6,6 @@
     "extension_count": 0,
     "number": "رقم ( 33 لسنة 2026 ) اشغال",
     "title": "تأهيل الطريق الرابط بين مدخل النساف والسدة بطول 900 متر وعرض 12 متر"
-  },
-  "d055de40-c3d7-45e4-b463-bb7d119b104e": {
-    "version_id": "aa10d2d2-7d99-47ec-9fb7-b7bdeb78c9c1",
-    "deadline": "2026-12-22 14:30",
-    "status": "Published",
-    "extension_count": 1,
-    "number": "SUP 71/2026/98",
-    "title": "مستلزمات أطفال / نبيذة أساسي"
-  },
-  "b106ba77-64ba-4609-a82e-de369609f617": {
-    "version_id": "1d39995a-ac37-4aa6-93de-4fe0f91e2b59",
-    "deadline": "2026-12-22 14:30",
-    "status": "Published",
-    "extension_count": 1,
-    "number": "SUP 87/2026/91",
-    "title": "مستلزمات كهروفسلجة القلب"
   },
   "ef9e2dfa-7276-4b69-961c-0398ebcf454f": {
     "version_id": "1480ab4a-119f-4864-a942-fbe48b4ebe2b",
@@ -591,14 +151,6 @@
     "number": "66/2026/36",
     "title": "تجهيز أجهزة الرنين المغناطيسي"
   },
-  "3a075f16-dab0-4769-a726-82d7197f8e2c": {
-    "version_id": "5b031077-7134-4c6e-aa50-d4eaf094db50",
-    "deadline": "2026-12-23 14:30",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "LAB 34-2026-15",
-    "title": "مواد متفرقة"
-  },
   "286d9f9e-7199-4fef-b11b-e61385c17088": {
     "version_id": "39053140-30cc-46a9-a889-0d779d14298e",
     "deadline": "2026-12-23 14:30",
@@ -606,14 +158,6 @@
     "extension_count": 0,
     "number": "MED - 14-2026-Aa",
     "title": "مناقصة عامة لتجهيز الأدوية"
-  },
-  "92d58153-8609-46d1-b8f3-c3cb395b9aff": {
-    "version_id": "95258109-2e29-46d2-879b-189188189830",
-    "deadline": "2026-12-23 14:30",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "SUP 71/2026/56R1",
-    "title": "مستلزمات أطفال / نبيذة أساسي ومعمرة أساسي ونبيذة ثانوي"
   },
   "751e6192-6272-4f86-85c2-2ec97100923c": {
     "version_id": "5fdc8261-38d2-40e9-92c7-b721b258d230",
@@ -623,14 +167,6 @@
     "number": "SUP 89/2026/77R7",
     "title": "مستلزمات العقم وأطفال الأنابيب / معمرة أساسي"
   },
-  "38e8ec25-7763-440b-bf14-df27229015d9": {
-    "version_id": "c00f782e-5336-404e-b019-5cf29300e0ad",
-    "deadline": "2026-12-24 10:00",
-    "status": "Published",
-    "extension_count": 0,
-    "number": "38/2026",
-    "title": "فحص و صيانة مولدات الوحدات الغازية (GE Frame 9E) لمحطات (النجيبية - ذي قار - السماوة المركبة -شط البصرة)"
-  },
   "79435cc1-4fe8-44e3-b85b-240e7cc05205": {
     "version_id": "96049771-a828-4a1a-9806-c628fcc3893a",
     "deadline": "2026-12-24 12:00",
@@ -638,6 +174,14 @@
     "extension_count": 0,
     "number": "2044/2026",
     "title": "أعمال أنشاء وتأهيل متفرقة"
+  },
+  "ab1bd471-c183-4e93-97ba-619cb9d72bdc": {
+    "version_id": "7b766f06-4fc4-4554-b842-f4610c3ae26f",
+    "deadline": "2026-12-24 12:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "3/2026",
+    "title": "مناقصة تحميل وتفريغ الحبوب في فرع كركوك / المراكز الخارجية"
   },
   "5785205d-892a-41d5-9874-fc83c4a863d7": {
     "version_id": "4bbe4775-027b-4fbb-bd3c-054f30399be0",
@@ -686,14 +230,6 @@
     "extension_count": 2,
     "number": "SUP 87/2026/90",
     "title": "مستلزمات جراحة القلب / نبيذة أساسي"
-  },
-  "dceb9c34-f931-492c-bf15-935e21c3ed02": {
-    "version_id": "bd2215fd-aab5-4e20-bdbe-7e7771ffc16e",
-    "deadline": "2026-12-24 14:30",
-    "status": "Published",
-    "extension_count": 1,
-    "number": "SUP 91 GSU/2026/95",
-    "title": "مستلزمات جراحة عامة / نبيذة أساسي ومعمرة أساسي ومعمرة ثانوي"
   },
   "1cf7bb39-5360-4d49-b814-43fb076f212a": {
     "version_id": "0c85b984-2a22-4e63-86da-0e5708ff11b7",
@@ -824,12 +360,12 @@
     "title": "اعادة اعلان مناقصة تجهيز حامض الكبريتيك المركز H2SO4 بتركيز 97% وبكمية 1000طن لمحطة كهرباء واسط الحرارية"
   },
   "8d4cfe6f-dc9b-4880-bddf-239c85f8940d": {
-    "version_id": "8a894627-2565-4ad7-b21c-c9dd18b76fce",
+    "version_id": "1aa1fb1c-2268-4f72-98e0-36b44f40bebb",
     "deadline": "2026-12-27 12:00",
     "status": "Published",
     "extension_count": 0,
     "number": "L1S-154",
-    "title": "اعادة نشر مناقصة تجهيز مواد كيمياوية صودا سائلة NaoH بكمية 700 طن ومادة حامض الهيدروكلوريك HCL بكمية 600 طن ومادة هايبو كلورات الصوديوم NAOCL بكمية 500 طن لمحطة كهرباء واسط الحرارية"
+    "title": "اعادة نشر مناقصة تجهيز مواد كيمياوية صودا سائلة NaoH بكمية 600 طن ومادة حامض الهيدروكلوريك HCL بكمية 500 طن ومادة هايبو كلورات الصوديوم NAOCL بكمية 200 طن لمحطة كهرباء واسط الحرارية"
   },
   "db2a30b0-44be-4798-a56b-c2690f0cded1": {
     "version_id": "36c7de24-f033-47ce-b4f9-113de20339ce",
@@ -991,6 +527,14 @@
     "number": "ATU/5",
     "title": "ATU/5"
   },
+  "b8b81674-584c-493c-a205-0c6d2f6a7953": {
+    "version_id": "d1cbe27a-2f01-43dc-b727-9c3331a1a41c",
+    "deadline": "2026-12-29 12:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "ش.ب/2026/27",
+    "title": "تجهيز الأثاث المكتبي و الأجهزة الرقمية لبناية فرع توزيع كهرباء الكاظمية"
+  },
   "1d525e86-bd93-468c-aea9-45b5738fd390": {
     "version_id": "79005b7e-aed2-4a80-b2e9-0ab6af2d5120",
     "deadline": "2026-12-29 13:00",
@@ -1014,6 +558,14 @@
     "extension_count": 0,
     "number": "PRJ-26-2391",
     "title": "TENDER FOR THE RENTAL OF THE CREW TRANSFER BOAT مناقصة استئجار زورق نقل الكوادر للمرافئ النفطية"
+  },
+  "3a075f16-dab0-4769-a726-82d7197f8e2c": {
+    "version_id": "d2ed9654-7440-49c1-b6ad-d0b352d57318",
+    "deadline": "2026-12-29 14:30",
+    "status": "Published",
+    "extension_count": 1,
+    "number": "LAB 34-2026-15",
+    "title": "مواد متفرقة"
   },
   "00296125-1388-4241-84d1-3f5103eba1cf": {
     "version_id": "714d87f9-92d8-4218-a901-565cd283abce",
@@ -1095,6 +647,14 @@
     "number": "MED -9-2026-Ac",
     "title": "مناقصة عامة لتجهيز الأدوية"
   },
+  "8360b3f5-528e-49ea-863d-6f34811a985d": {
+    "version_id": "4de69993-e1ca-4c6b-bcbd-93fc79cbc20c",
+    "deadline": "2026-12-31 11:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "المناقصة م.ر 2 / 2026",
+    "title": "تجهيز محولات توزيع سعة 400 ك ف أ"
+  },
   "1fd95d01-441f-453d-b236-f13a7a21e744": {
     "version_id": "96f92eda-deaf-4356-826d-3b538d89dd34",
     "deadline": "2026-12-31 12:00",
@@ -1111,6 +671,14 @@
     "number": "2026/9",
     "title": "مناقصة عامة لتجهيز الأدوية"
   },
+  "6b2d77e0-f789-4829-abb1-d86e39f67df0": {
+    "version_id": "867fcf60-c20d-4c3f-8d07-790c60023f48",
+    "deadline": "2027-01-03 11:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "ش ن و / هـ /26093",
+    "title": "ترميم الفيلا المرقمة 29الواقعة ضمن مجمع الوزراء لصالح وزارة النفط"
+  },
   "387c99aa-31d1-44b3-a379-0748cc1f8648": {
     "version_id": "bac779d2-eb20-4007-bda7-c1f466d17a39",
     "deadline": "2027-01-03 12:00",
@@ -1118,6 +686,14 @@
     "extension_count": 0,
     "number": "121",
     "title": "اعلان فرصة استثمارية"
+  },
+  "cc308331-f0ec-44da-9c04-195432b987eb": {
+    "version_id": "06998195-767b-40f3-94fe-e933bc9f92bd",
+    "deadline": "2027-01-03 12:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "14/2026",
+    "title": "تجهيز اثاث مكتبي وأجهزة كهربائية لمديرية شؤون العشائر ومديرية التعاون الدولي"
   },
   "a34a5bfc-829d-410b-8ccc-198b4c39d0a3": {
     "version_id": "642ed034-8798-430b-897c-b157c091853f",
@@ -1135,6 +711,14 @@
     "number": "935/2025",
     "title": "تجهيز سيارات اطفاء عدد 8"
   },
+  "55117822-98f8-43b8-a4fc-89b1b8ae894a": {
+    "version_id": "bd856ed3-0df6-472d-bffa-eadb8186179c",
+    "deadline": "2027-01-03 12:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "L1G-106",
+    "title": "اعادة اعلان مناقصة تجهيز فلاتر هواء 3680 قطعة مخروطية و 3680 قطعة اسطوانية لوحدات Frame 9E محطة كهرباء القدس"
+  },
   "3b48f88a-c8ac-4326-b722-448898ec5986": {
     "version_id": "caf58dba-40f3-4f37-992b-9b7f2abf95e6",
     "deadline": "2027-01-03 14:00",
@@ -1150,6 +734,14 @@
     "extension_count": 1,
     "number": "33/2026",
     "title": "تجهيز المحولة الرئيسية Main Transformer 400/15Kv لمحطة كهرباء الكحلاء الغازية"
+  },
+  "f47f7fe7-f694-4ee1-8167-ec67dfbe584c": {
+    "version_id": "17912bdb-064f-4f6f-bc94-7c1d45422c1f",
+    "deadline": "2027-01-04 12:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "ATU/6",
+    "title": "ATU/6"
   },
   "7f99777a-93d4-4e7a-b7ca-0791bc215f5b": {
     "version_id": "494b5179-9013-4d66-91a4-279ae4ef2b36",
@@ -1167,6 +759,14 @@
     "number": "5/2024",
     "title": "مشروع انشاء خط تجميع وصيانة صمامات النفط والماء"
   },
+  "ff40b1ce-38fb-434e-a78b-3aab99aa9462": {
+    "version_id": "e6f47d43-e44a-4d99-9f99-5cce73aa3ad1",
+    "deadline": "2027-01-04 14:30",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "MED -17-2026",
+    "title": "مناقصة عامة لتجهيز الأدوية"
+  },
   "07a1463e-0e3b-46fe-8096-1906ba1a80c5": {
     "version_id": "33e08ea4-64a6-4769-aa31-05b11d4233c6",
     "deadline": "2027-01-04 14:30",
@@ -1174,6 +774,30 @@
     "extension_count": 0,
     "number": "SUP 91 NUS/2026/79R",
     "title": "مستلزمات جراحة عصبية / نبيذة أساسي"
+  },
+  "65d10ed3-6ade-4c00-947a-b47a64e942e3": {
+    "version_id": "cdfcbb82-0361-47ee-9df2-76058a73f6dc",
+    "deadline": "2027-01-05 12:00",
+    "status": "Published",
+    "extension_count": 1,
+    "number": "5558\\ PR-01 \\2026",
+    "title": "تجهيز معدات الحريق مع كافة الملحقات &تصميم وتجهيز منظومة الاطفاء الذاتي المتكاملة لمشروع تصميم وتجهيز وتنفيذ خزانات النفط الخام عدد(3)سعة (30000)ثلاثون الف م3 ومضخات عدد(2)في مصفى البصرة"
+  },
+  "d055de40-c3d7-45e4-b463-bb7d119b104e": {
+    "version_id": "eac4011d-c34c-40e0-b1fd-a98a779e68ec",
+    "deadline": "2027-01-05 14:30",
+    "status": "Published",
+    "extension_count": 2,
+    "number": "SUP 71/2026/98",
+    "title": "مستلزمات أطفال / نبيذة أساسي"
+  },
+  "b106ba77-64ba-4609-a82e-de369609f617": {
+    "version_id": "b30b9151-6bbf-425c-8195-61385a8446db",
+    "deadline": "2027-01-05 14:30",
+    "status": "Published",
+    "extension_count": 2,
+    "number": "SUP 87/2026/91",
+    "title": "مستلزمات كهروفسلجة القلب"
   },
   "c3ae3fdd-7d2d-4834-afa6-91189e04d12b": {
     "version_id": "60a9a73b-c5c1-46fb-8b30-956cde71a273",
@@ -1222,6 +846,30 @@
     "extension_count": 0,
     "number": "4799",
     "title": "مشروع المطور العقاري في ناحية سيد الشهداء"
+  },
+  "92d58153-8609-46d1-b8f3-c3cb395b9aff": {
+    "version_id": "0dfd4684-ab6c-4f26-b9da-5101ed0a31bf",
+    "deadline": "2027-01-07 14:30",
+    "status": "Published",
+    "extension_count": 1,
+    "number": "SUP 71/2026/56R1",
+    "title": "مستلزمات أطفال / نبيذة أساسي ومعمرة أساسي ونبيذة ثانوي"
+  },
+  "dceb9c34-f931-492c-bf15-935e21c3ed02": {
+    "version_id": "52053047-ae8c-4489-ae6b-40eb30787963",
+    "deadline": "2027-01-07 14:30",
+    "status": "Published",
+    "extension_count": 2,
+    "number": "SUP 91 GSU/2026/95",
+    "title": "مستلزمات جراحة عامة / نبيذة أساسي ومعمرة أساسي ومعمرة ثانوي"
+  },
+  "38e8ec25-7763-440b-bf14-df27229015d9": {
+    "version_id": "adeae89b-04e4-414e-8039-b8b97b96e034",
+    "deadline": "2027-01-10 10:00",
+    "status": "Published",
+    "extension_count": 1,
+    "number": "38/2026",
+    "title": "فحص و صيانة مولدات الوحدات الغازية (GE Frame 9E) لمحطات (النجيبية - ذي قار - السماوة المركبة -شط البصرة)"
   },
   "b2c92667-5d90-468a-9ffb-4a058a345023": {
     "version_id": "3fcca2f7-619f-4a07-a5f5-f6176549499d",
@@ -1375,6 +1023,14 @@
     "number": "9",
     "title": "خط انتاج اسلاك اللحام مختلفة الانواع"
   },
+  "9b037562-bd43-436f-aa8e-f373c0180ced": {
+    "version_id": "88044e64-b207-49c8-8f04-ad832376e33f",
+    "deadline": "2027-01-10 12:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "L1S-167",
+    "title": "تجهيز مواد احتياطية لمنظومة الهيدروجين لوحدات المرحلة الاولى والثانية لقسم السيطرة الذاتية وحسب الاعداد المثبتة في استمارة المواصفات الفنية لمحطة كهرباء واسط الحرارية"
+  },
   "1ee860f3-2c3d-4b4c-8dde-b7cc152b7e8e": {
     "version_id": "1eccfafb-ad1e-4ab6-812f-4c6e1db6b3e3",
     "deadline": "2027-01-10 12:00",
@@ -1382,6 +1038,14 @@
     "extension_count": 0,
     "number": "ت7 /2026",
     "title": "مناقصة تجهيز وتوصيل المواد الخاصة لخزان الماء 10000 م3 ذو سقف ثابت مع جميع ملحقاته في موقع مصفى البصرة"
+  },
+  "cfdf3db1-3c1d-4640-913f-762804e4888e": {
+    "version_id": "04042d5e-6047-4725-9eb7-3c65466077c5",
+    "deadline": "2027-01-11 12:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "L1G-107",
+    "title": "شراء فواصل تمدد لوحدات Expansion Exhaust joint F9E لمحطة كهرباء القدس الحرارية"
   },
   "4ba91302-629d-42ab-a3b5-c26d3e6579af": {
     "version_id": "f6a02630-a917-4993-8d38-93ba982a6311",
@@ -1398,6 +1062,22 @@
     "extension_count": 0,
     "number": "ش ن و -ت -26056",
     "title": "مشروع منظومة الطاقة الشمسية لغرف الحراس في حقل عكاس"
+  },
+  "07eed8cd-cbbf-4d10-8f5b-7fcfff8c5634": {
+    "version_id": "bdb07bb2-6e43-400d-8214-05b9e317d52b",
+    "deadline": "2027-01-12 12:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "9017/26/35",
+    "title": "كرفانات لرصيفي (1,3)"
+  },
+  "a4cbdf63-f4b7-4e7a-a2d9-779bc29f8f4f": {
+    "version_id": "643430bc-b94f-4f4a-b83c-880932a10297",
+    "deadline": "2027-01-13 12:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "L4G-105",
+    "title": "تجهيز مواد خاصة بصيانة الوحدات التوليدية نوعGE Frame-5 لمحطة كهرباء جنوب بغداد الغازية الثانية"
   },
   "513dba49-986c-4c09-911f-8db1c7a60da3": {
     "version_id": "4f92964e-cdd9-43d8-b5c9-a87f89c600df",
@@ -1487,6 +1167,14 @@
     "number": "18/2026",
     "title": "إعلان فرصة استثمارية رقم (18/2026) بناية خدمية متعددة الأغراض ومركز خدمات هندسية متعددة الطوابق"
   },
+  "22e4a37f-9061-47b8-b98b-b5e5d5cd1c94": {
+    "version_id": "170d7a16-44e8-43a7-8328-8cb5b536d8ef",
+    "deadline": "2027-01-17 12:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "L4G-104",
+    "title": "تجهيز فلاتر هواء اسطواني + مخروطي للوحدات التوليدية(1-16) وبعدد(2160) زوج لمحطة كهرباء جنوب بغداد الغازية الثانية"
+  },
   "f9da54c3-0a84-4bb2-b6e5-146d93e41820": {
     "version_id": "3ffe7542-ee59-4a55-9667-bd71eb02eea5",
     "deadline": "2027-01-20 11:00",
@@ -1495,6 +1183,30 @@
     "number": "(ش ن و- هـ- 26024)",
     "title": "شراء اجهزة فحص القابلوات الكهربائية"
   },
+  "006f54de-09c5-492d-a461-fea73b3ec908": {
+    "version_id": "cd9e7dfc-a0f7-48b3-af47-b153bb7354a9",
+    "deadline": "2027-01-20 12:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "L4G-100",
+    "title": "تأهيل مواد توربين خاص بالوحدات التوليدية 1-8 لمحطة كهرباء جنوب بغداد الغازية الثانية"
+  },
+  "a3765e11-6ce5-43e3-a9e5-b2a48adc1c35": {
+    "version_id": "38ad0194-0893-454a-a396-c272b15ba010",
+    "deadline": "2027-01-20 14:30",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "5638",
+    "title": "انشاء مجمع تجاري"
+  },
+  "75c9dd9d-9106-450b-b8ed-38ed2a14a532": {
+    "version_id": "2503eb16-0eef-4b6d-b819-a7c633afa3bc",
+    "deadline": "2027-01-21 14:30",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "5679",
+    "title": "انشاء سوق استثماري"
+  },
   "957d526c-47b9-4dff-858b-0afd7973285e": {
     "version_id": "274dc221-2b3a-41f6-99ca-f883e10fda59",
     "deadline": "2027-01-24 11:00",
@@ -1502,5 +1214,45 @@
     "extension_count": 0,
     "number": "1ifp لسنة 2026",
     "title": "مناقصة التاهيل المسبق لتنفيذ وتشغيل وصيانة مشروع ماء سامراء في محافظة صلاح الدين بطاقة 6000م3/ساعة"
+  },
+  "0c5d0920-c12e-4127-baca-681b01db8761": {
+    "version_id": "78ee0932-1aaa-4e9d-a32d-1ebbf7ad31f1",
+    "deadline": "2027-01-28 11:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "23",
+    "title": "جهاز معجل خطي عدد (1) لمستشفى الاورام / محافظة نينوى"
+  },
+  "9e235104-3ef9-48ee-924c-0752e2ef58ed": {
+    "version_id": "9812338b-e591-4ea2-95b1-384c72e2f5e5",
+    "deadline": "2027-01-31 11:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "ش ن و/ت/26012",
+    "title": "انشاء مخزن مواد كيمياوية"
+  },
+  "0cf35ec8-af7a-422a-ac4f-3d51f29bf444": {
+    "version_id": "986758c2-5826-4a6e-a800-62ba07bfe232",
+    "deadline": "2027-02-02 14:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "1",
+    "title": "مشروع تصنيع وتجميع وصيانة عجلات مكافحة الحرائق والاسعافات والعيادات المتنقلة بانواعها"
+  },
+  "b1c4871e-a808-425a-86cc-55125e184a62": {
+    "version_id": "316f3885-9eaa-4144-a74a-6615c60bd176",
+    "deadline": "2027-02-02 14:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "2",
+    "title": "مشروع تصنيع وتجميع وصيانة الخزانات العمودية والافقية والخزانات المقطعية لمختلف الاستخدامات"
+  },
+  "020d28d3-a8c4-42a7-b763-71f8cafee54c": {
+    "version_id": "e8a61cdc-8756-4df5-99b6-f2ed1511dd1f",
+    "deadline": "2027-03-01 12:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "ISDB-HTI-W01",
+    "title": "اعمال اعادة بناء وتأثيث المعهد التنقني الحويجة في محافظة كركوك"
   }
 }
