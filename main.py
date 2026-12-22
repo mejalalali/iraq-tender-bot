@@ -364,6 +364,27 @@ def normalize_tender(record, translations, now_text):
     status_raw = clean(record.get("status"))
     extension_count = int(record.get("extensionCount") or 0)
 
+    status_labels = {
+        "Published": "منتشرشده",
+        "Closed": "بسته‌شده",
+        "Awarded": "واگذارشده",
+        "Canceled": "لغوشده",
+    }
+    status_fa = status_labels.get(status_raw, f"سایر وضعیت‌ها: {status_raw or 'نامشخص'}")
+    if status_raw == "Published":
+        close_date = record.get("closeDate")
+        if close_date:
+            try:
+                close_dt = datetime.fromisoformat(str(close_date).replace("Z", "+00:00"))
+                if close_dt <= datetime.now(timezone.utc):
+                    status_fa = "مهلت‌گذشته"
+                else:
+                    status_fa = "تمدیدشده" if extension_count > 0 else "فعال"
+            except (ValueError, TypeError):
+                status_fa = "تمدیدشده" if extension_count > 0 else "فعال"
+        else:
+            status_fa = "تمدیدشده" if extension_count > 0 else "فعال"
+
     return {
         "id": clean(record.get("tenderId")),
         "version_id": clean(record.get("tenderVersionId")),
@@ -376,7 +397,7 @@ def normalize_tender(record, translations, now_text):
         "published": format_date(record.get("publishDate")),
         "deadline": format_date(record.get("closeDate")),
         "status_raw": status_raw,
-        "status_fa": "تمدیدشده" if extension_count > 0 else "فعال",
+        "status_fa": status_fa,
         "extension_count": extension_count,
         "republish_count": int(record.get("republishCount") or 0),
         "url": get_document_url(record),
@@ -385,48 +406,10 @@ def normalize_tender(record, translations, now_text):
 
 
 def classify_records(records, translations, now_text):
-    tenders = []
-    excluded_counts = {
-        "Canceled": 0,
-        "Closed": 0,
-        "Awarded": 0,
-        "Other": 0,
-        "ExpiredPublished": 0,
-    }
-    now_utc = datetime.now(timezone.utc)
-
-    for record in records:
-        status = clean(record.get("status"))
-        if status == "Canceled":
-            excluded_counts["Canceled"] += 1
-            continue
-        if status == "Closed":
-            excluded_counts["Closed"] += 1
-            continue
-        if status == "Awarded":
-            excluded_counts["Awarded"] += 1
-            continue
-        if status != "Published":
-            excluded_counts["Other"] += 1
-            continue
-
-        close_date = record.get("closeDate")
-        if close_date:
-            try:
-                close_dt = datetime.fromisoformat(
-                    str(close_date).replace("Z", "+00:00")
-                )
-                if close_dt <= now_utc:
-                    excluded_counts["ExpiredPublished"] += 1
-                    continue
-            except ValueError:
-                # Keep unfamiliar date formats for manual review.
-                pass
-
-        tenders.append(normalize_tender(record, translations, now_text))
-
+    # Archive every tender returned by ITP; status is recorded, not filtered out.
+    tenders = [normalize_tender(record, translations, now_text) for record in records]
     tenders.sort(key=lambda item: (item["deadline"], item["number"]))
-    return tenders, excluded_counts
+    return tenders, {}
 
 
 def get_google_client():
@@ -574,8 +557,11 @@ def main():
     previous = load_json(STATE_FILE)
 
     tenders, excluded = classify_records(records, translations, now_text)
-    active_count = sum(1 for item in tenders if item["extension_count"] == 0)
-    extended_count = len(tenders) - active_count
+    status_counts = {}
+    for item in tenders:
+        status_counts[item["status_fa"]] = status_counts.get(item["status_fa"], 0) + 1
+    active_count = status_counts.get("فعال", 0)
+    extended_count = status_counts.get("تمدیدشده", 0)
 
     # Persist translations before the Google Sheets operation.
     save_json(TRANSLATION_FILE, translations)
@@ -613,11 +599,11 @@ def main():
         f"موارد جدید: {new_count}",
         f"موارد دارای تغییر: {changed_count}",
         "",
-        "موارد حذف‌شده از جدول:",
-        f"لغوشده: {excluded['Canceled']}",
-        f"بسته‌شده: {excluded['Closed']}",
-        f"واگذارشده: {excluded['Awarded']}",
-        f"منتشرشده با مهلت گذشته: {excluded['ExpiredPublished']}",
+        f"کل مناقصات ثبت‌شده در آرشیو: {len(tenders)}",
+        f"مهلت‌گذشته: {status_counts.get('مهلت‌گذشته', 0)}",
+        f"بسته‌شده: {status_counts.get('بسته‌شده', 0)}",
+        f"واگذارشده: {status_counts.get('واگذارشده', 0)}",
+        f"لغوشده: {status_counts.get('لغوشده', 0)}",
         "",
         "Google Sheets:",
         sheet_url,
@@ -625,8 +611,8 @@ def main():
     send_telegram(message)
 
     print(
-        f"Completed. Active={active_count}, Extended={extended_count}, "
-        f"Excluded={sum(excluded.values())}"
+        f"Completed. Total={len(tenders)}, Active={active_count}, "
+        f"Extended={extended_count}, Statuses={status_counts}"
     )
 
 
