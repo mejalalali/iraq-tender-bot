@@ -18792,9 +18792,9 @@
     "title": "تجهيز فلاتر هواء التورباين مخروطي عدد/2000 فلتر + اسطواني عدد/2000 فلتر لمحطة كهرباء القيارة الغازية"
   },
   "421e65b0-b76c-4608-8feb-9c6586aac1aa": {
-    "version_id": "0e526399-2390-461b-b518-a6fc6f3c17e5",
+    "version_id": "c6b2db65-762b-43c2-aaa3-528a53567255",
     "deadline": "2026-09-21 12:00",
-    "status": "Closed",
+    "status": "Awarded",
     "extension_count": 1,
     "number": "ت 1 /2026",
     "title": "تجهيز محطات توزيع سريعة النصب (E-house) نوع (GIS)جهد (33/11 كف) مع محولات قدرة سعة (31.5 MVA) عدد/40"
@@ -25134,6 +25134,22 @@
     "extension_count": 0,
     "number": "9017/26/35",
     "title": "كرفانات لرصيفي (1,3)"
+  },
+  "e555443c-f24f-4459-9396-3f3113387b48": {
+    "version_id": "4598d289-7176-4d3c-95c8-ab0c7d95429e",
+    "deadline": "2027-01-12 12:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "E2D-020",
+    "title": "صيانة راس التوليد generator المصنع من قبل شركة ALSTOM لمحطة كهرباء ديزلات حديثة"
+  },
+  "467a300d-acd7-4d30-8f23-a2319acd37ab": {
+    "version_id": "a4be2156-dcdd-4734-b64d-53c3d544b264",
+    "deadline": "2027-01-12 12:00",
+    "status": "Published",
+    "extension_count": 0,
+    "number": "L1G-115",
+    "title": "تأهيل منظومة عادم الوحدة التوليدية الاولى United Exhaust System لمحطة كهرباء القدس"
   },
   "a4cbdf63-f4b7-4e7a-a2d9-779bc29f8f4f": {
     "version_id": "643430bc-b94f-4f4a-b83c-880932a10297",
